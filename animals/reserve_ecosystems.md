@@ -26,6 +26,8 @@ _source: doctor Branch C 2026-10-19 [https://primagames.com/gaming/planet-zoo-2-
 Reserve Biodiversity Rating = Ecosystem Rating + Research Rating. Ecosystem Rating rises with Established and Flourishing ecosystems, removing Environmental Pollution and Invasive Flora, and Species Diversity (more different species released).
 _source: doctor Branch C 2026-10-19 [https://www.planetzoogame.com/en-US/2/player-guides/wildlife-reserves] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:editorial-en]`
 
+> **Cross-system dependency** -- see `../dependencies.md` DEP-030.
+
 A Release Group for a species may need that species researched in a zoo first. Release Groups take only animals already in Animal Storage; once finalised the animals go to acclimatisation and cannot return to the zoo.
 _source: doctor Branch C 2026-10-19 [https://www.planetzoogame.com/en-US/2/player-guides/wildlife-reserves] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:editorial-en]`
 
@@ -159,7 +161,7 @@ These chains are stated by the data above (not derived orderings):
 - **Flourishing Lowland Rainforest** (Low Browsers, Terrestrial Seed Dispersers, Terrestrial Pollinators) is required by the Sumatran Tiger. Terrestrial Pollinators are Binturong, Eurasian Brown Bear, Red Deer, Sumatran Orangutan; the Orangutan lists Peatland or Montane Rainforest, so a second ecosystem feeds the first.
 - **Flourishing Open Canopy Forest or Mixed Lowland Forest** is required by the Grey Wolf (roles Low Browsers, Terrestrial Seed Dispersers, Terrestrial Spore Dispersers; the spore dispersers are only Common Warthog and Wild Boar).
 - **Flourishing Lake** is required by the Eurasian Brown Bear (alongside Moorland). The lake variant roles are Wetland Engineers (Asian Small-Clawed Otter, Common Hippopotamus, Eurasian Beaver) and Underwater Grazers (Blunthead Cichlid, Common Rudd, Giant Gourami). The page names "Flourishing Lake" without a variant; the bear's ecosystem list shows Lake (Taiga).
-- **Predator prerequisites:** every predator read needs a prey role filled first (Medium Prey; the Grey Wolf also Small Prey).
+- **Predator prerequisites:** every one of the eight predators read here needs a prey role filled first (Medium Prey; the Grey Wolf also Small Prey); the Cheetah, read later, is in `species_requirements.md`.
 - Wikily's pages do not state a "needs a neighbouring ecosystem established" rule; the only cross-ecosystem links found are the species-mediated ones above.
 _source: doctor Branch C 2026-10-19 [Wikily ecosystem and release-group pages listed above; https://primagames.com/gaming/planet-zoo-2-flourishing-ecosystem (Flourishing is required for certain Release Groups)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`
 

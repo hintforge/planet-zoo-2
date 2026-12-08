@@ -6,6 +6,8 @@
 
 Universal core file. Every claim carries its own metadata line directly beneath it. Default confidence is medium: the game launched 2026-10-13, Update 1.0.4 (14 Oct) changed many values, and most facts rest on one wiki family. Only one fact has reached the 5-independent-source "confirmed" floor (the festive scenery count, doctor research 2026-12-08), so only that line carries `[Confirmed: ...]`. Where a fact is carried over from the first Planet Zoo (2019) it is marked as such; none are used here.
 
+**Role split (zipper 2026-12-08, accepted as design):** this file owns the Franchise gate conditions and the patch list; `animals/accreditation.md` ("After launch") owns the species-side view of the post-launch tier counts and the Deluxe rule, and `animals/species_requirements.md` owns per-species care data (the Cheetah entry here is a pointer to it).
+
 ## Game modes
 Career, Sandbox, Franchise (official Game Modes page, fetched 2026-10-19). Career: new Conservation Coordinator at FEN across Wildlife Reserves, zoos and scenarios; Bronze/Silver/Gold objectives (see `sections/career_progression.md`). Sandbox: free building with a selectable simulation/challenge level. Franchise: a network of interconnected zoos and Wildlife Reserves, animal trading and community conservation.
 _source: Stage 0 + P1 result 2026-10-19 [official game-modes page] · capture: browser_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ (official page plus wiki and reviews agree; wording only)
@@ -40,7 +42,7 @@ _source: P1 result 2026-10-19 [ref 5 (wikily.gg/planet-zoo-2/game-modes)] · cap
   _source: P1 result 2026-10-19 [ref 5 (wikily.gg/planet-zoo-2/game-modes)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`
 - Franchise is online: a network of zoos and reserves with Community Challenges; trading animals with other players; credits are **not shared** between Franchise and offline modes [refs 5, 8, 35].
   _source: P1 result 2026-10-19 [ref 5 (wikily.gg/planet-zoo-2/game-modes); ref 8 (wikily.gg/planet-zoo-2/conservation-projects); ref 35 (xboxygen.com review)] · capture: browser_fetch (refs 5, 8) / web_fetch (ref 35) · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Corroborated: 2 sources, 2 languages -- below 5-source floor]`
-- Ways to earn CC in Franchise: releasing animals (Release Groups into a reserve pay well; any animal can be "quick released" but cannot then be followed); greeting VIP visitors who represent friends' or other players' avatars; Community Challenge rewards; selling animals for CC on the market (best value for endangered animals and rare albino or leucistic variants) [refs 8, 32].
+- Ways to earn CC in Franchise: releasing animals (Release Groups into a reserve pay well; any animal can be "quick released" but cannot then be followed; the 2026-12-08 guides add that an animal bought with cash cannot be released to the wild, see `animals/welfare_breeding_release.md`); greeting VIP visitors who represent friends' or other players' avatars; Community Challenge rewards; selling animals for CC on the market (best value for endangered animals and rare albino or leucistic variants) [refs 8, 32].
   _source: P1 result 2026-10-19 [ref 8 (wikily.gg/planet-zoo-2/conservation-projects); ref 32 (primagames.com, 13 Oct 2026)] · capture: browser_fetch (ref 8) / web_fetch (ref 32) · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Corroborated: 2 sources, 1 language -- below 5-source floor]`
 
 > **Cross-system dependency** -- see `dependencies.md` PON-001.
@@ -64,7 +66,7 @@ _source: Stage 0 + P1 result 2026-10-19 [official game-modes page] · capture: b
 Species needs, habitat building, aquariums (freshwater, brackish, saltwater) and aviaries. Full coverage in `animals/welfare_breeding_release.md` and `animals/aquariums_and_aviaries.md`; species roster in `animals/roster.md`.
 
 ## Research and conservation
-Research trees (217 topics), field research in Wildlife Reserves and conservation projects: `items/upgrades.md`. Conservation Credits (CC) are spent on higher-tier animals and pay project requirements (they pay for an animal; they do not unlock its Accreditation tier -- see `animals/accreditation.md`); earned from releases, quick releases and project rewards; in Franchise also from trading and Community Challenges [refs 8, 32]. Starting CC: Franchise 300; Sandbox Default and Creative presets unlimited [ref 8].
+Research trees (218 topics, 217 at launch), field research in Wildlife Reserves and conservation projects: `items/upgrades.md`. Conservation Credits (CC) are spent on higher-tier animals and pay project requirements (they pay for an animal; they do not unlock its Accreditation tier -- see `animals/accreditation.md`); earned from releases, quick releases and project rewards; in Franchise also from trading and Community Challenges [refs 8, 32]. Starting CC: Franchise 300; Sandbox Default and Creative presets unlimited [ref 8].
 _source: P1 result 2026-10-19 [ref 8 (wikily.gg/planet-zoo-2/conservation-projects); ref 32 (primagames.com, 13 Oct 2026)] · capture: browser_fetch (ref 8) / web_fetch (ref 32) · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Corroborated: 2 sources, 1 language -- below 5-source floor]`
 
 ## Wildlife Reserves
@@ -142,6 +144,10 @@ _source: P2 result 2026-10-19 [P2 refs 20, 21, 31-33, 35, 36, 40 as shown in eac
 > **Cross-system dependency** -- see `dependencies.md` DEP-024: each Accreditation tier adds species to Animal Trading, and a species is buyable only once its tier is unlocked.
 
 > **Cross-system dependency** -- see `dependencies.md` DEP-026: Accreditation tiers hand out the Research Network pieces.
+
+> **Cross-system dependency** -- see `dependencies.md` DEP-030.
+
+> **Cross-system dependency** -- see `dependencies.md` DEP-029.
 
 - Update 1.0.10 (9 Nov 2026): Deluxe animals now only need Level 1 Accreditation to purchase in Franchise mode; the developer is investigating Franchise settings that would let players choose their own accreditation challenge and animal gating in a future update. This replaces the earlier reading that owning Deluxe does not skip tiers (`animals/accreditation.md`).
   _source: official Update 1.0.10 notes, planetzoogame.com, 2026-11-09, read 2026-12-08 (https://www.planetzoogame.com/en-US/2/updates/1-0-10) · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:official-pr]`
@@ -230,6 +236,9 @@ _source: official update notes 1.0.5 to 1.0.14, planetzoogame.com/en-US/2/update
   _source: doctor result 2026-12-08 [planetzoo2animals.com accreditation page; Wikily game-modes page; allthings.how Conservation Credits guide; official Update 1.0.5, 1.0.8 and 1.0.13 notes] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Corroborated: 4 sources, 1 language -- below 5-source floor]`
 - Currencies: animals bought with cash have lower genetic quality and cannot be released to the wild (their offspring can); CC pay for Franchise-market animals, new Wildlife Reserve permits and extra zoos. A tier unlock lists the species, but the player market may still hold none for sale, which is not a failed unlock.
   _source: doctor result 2026-12-08 [allthings.how Conservation Credits guide and Franchise accreditation guide; Wikily animals page; Whisper of the House] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Corroborated: 4 sources, 1 language -- below 5-source floor]`
+
+> **Cross-system dependency** -- see `dependencies.md` PON-003.
+
 - Cash, Conservation Credits and tier locks: no patch note from 1.0.5 to 1.0.14 changes this. Two guides (allthings.how, Whisper of the House) say cash or CC do not get around a tier lock; Wikily's Zoopedia list page says "Conservation Credits allow you to adopt higher tier animals into your zoo" (apparently the in-game tutorial text). The two readings contradict and are not resolved; `animals/accreditation.md` keeps the "no bypass" reading.
   _source: doctor result 2026-12-08 [allthings.how; Whisper of the House; Wikily animals page] · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Contradicted across sources -- see notes]`
 - Franchise setting to "choose their level of accreditation challenge and animal gating" is not shipped: Frontier said in the 1.0.10 notes it is being investigated for a future update; the 1.0.11, 1.0.13 and 1.0.14 notes do not mention it.

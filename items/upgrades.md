@@ -11,14 +11,14 @@ Research and conservation projects are decided through the Planet Hub (all modes
 ## Research trees [ref 4 (wikily.gg/planet-zoo-2/research)]
 | Tree | Topics | Levels | What each level does |
 |---|---|---|---|
-| Species Research | 136 | 3 to 6 per species | reveals a thriving requirement; raises fertility by 15%, then 30%; adds the species fact sheet as an education topic; enables its release groups |
+| Species Research | 137 (136 at launch; the Cheetah is the added one) | 3 to 6 per species | reveals a thriving requirement; raises fertility by 15%, then 30%; adds the species fact sheet as an education topic; enables its release groups |
 | Disease Research | 52 | 3 | raises immunity of every species that can catch the disease by 25% / 50% / 75% and lowers its lethality |
 | Enrichment Research | 22 | 1 | each topic unlocks a set of toys or feeders (84 enrichment items in total) |
 | Education Research | 7 | 1 | adds education topics or stations (37 topics, 8 stations: education boards, conservation boards, speakers, interactive stations) |
 
 _source: P1 result 2026-10-19 [ref 4 (wikily.gg/planet-zoo-2/research)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`
 
-Total 217 topics; 425 thriving requirements across species. The per-topic list was not captured.
+Total 218 topics (217 at launch); 425 thriving requirements across species. The per-topic list was not captured.
 _source: P1 result 2026-10-19 [ref 4 (wikily.gg/planet-zoo-2/research)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`
 - Research is done by **Vets** in a Research Centre (Small: 1 researcher; Large: 6). The centre needs power and a path; staff put feeding and treatment first, so an under-staffed zoo researches slowly.
   _source: P1 result 2026-10-19 [ref 4 (wikily.gg/planet-zoo-2/research)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`

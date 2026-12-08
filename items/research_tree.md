@@ -6,7 +6,7 @@
 
 Built for an interactive research-planner tool. The overview of the four trees and of conservation projects is in `upgrades.md`; this file holds the topic-level data. Every claim carries its own `_source:` line. Spoiler layout: tree structure and the topic lists are tier 0; rows that name a chapter 1-3 reserve are tier 1; rows that name a chapter 4 reserve are in the last table at tier 2.
 
-**Coverage (located vs total, 217 topics in 4 trees).** Topic names: Disease 52 of 52, Enrichment 22 of 22, Education 7 of 7, Species 100 of 136 read on the index (page 1 of 2; the other 36 names are on page 2, not read; the species topics are one per species, so the species list in `../animals/accreditation.md` is the candidate list). That is 181 of 217 names read directly. Level counts: known for all 217 (Species 3 to 6 levels with a distribution for all 136, Disease 3, Enrichment 1, Education 1). Level-by-level unlock text read on the topic's own page for 22 of 217 topics: 20 species, 1 disease (Amoebiasis; the level effect is stated once for all 52), 1 enrichment topic (Aquatic Toy Enrichments); 0 of 7 education topics. Prerequisite (research gate) data: read on the 20 species pages; for the other 116 species only the count (58 gated) and, for the Great Rift Valley, the 19 names.
+**Coverage (located vs total, 218 topics in 4 trees since Update 1.0.13, 217 at launch; every count in this paragraph is a launch figure, see the update below).** Topic names: Disease 52 of 52, Enrichment 22 of 22, Education 7 of 7, Species 100 of 136 read on the index (page 1 of 2; the other 36 names are on page 2, not read; the species topics are one per species, so the species list in `../animals/accreditation.md` is the candidate list). That is 181 of 217 names read directly. Level counts: known for all 217 (Species 3 to 6 levels with a distribution for all 136, Disease 3, Enrichment 1, Education 1). Level-by-level unlock text read on the topic's own page for 22 of 217 topics: 20 species, 1 disease (Amoebiasis; the level effect is stated once for all 52), 1 enrichment topic (Aquatic Toy Enrichments); 0 of 7 education topics. Prerequisite (research gate) data: read on the 20 species pages; for the other 116 species only the count (58 gated) and, for the Great Rift Valley, the 19 names.
 _source: doctor Branch C 2026-10-19 [https://wikily.gg/planet-zoo-2/research (217 topics); .../research/species; .../research/disease; .../research/enrichment; .../research/education (all under https://wikily.gg/planet-zoo-2/)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`
 
 Update after Update 1.0.13 (doctor research 2026-12-08): Wikily now states 218 research topics (137 species, 52 disease, 22 enrichment, 7 education), the extra species topic being the new Cheetah; the 217 and 136 above are the launch counts. It states 425 thriving requirements in total, and the 58 gated species still hold. Of the Cheetah's six levels, thriving requirements are in `../animals/species_requirements.md`.
@@ -17,12 +17,12 @@ _source: doctor result 2026-12-08 [Wikily research page, fetched 2026-12-08] · 
 
 ## How the trees work
 
-All four trees are researched by Vets at a Research Centre (Small: 1 researcher; Large: 6); species research happens at a habitat or exhibit that holds the species plus a Research Centre (the topic pages say "Habitat or exhibit and Research Centre"). The Research Centre needs power and a path; staff put feeding and treatment first. Totals: 217 topics, 425 thriving requirements, up to +30% fertility, up to +75% immunity.
+All four trees are researched by Vets at a Research Centre (Small: 1 researcher; Large: 6); species research happens at a habitat or exhibit that holds the species plus a Research Centre (the topic pages say "Habitat or exhibit and Research Centre"). The Research Centre needs power and a path; staff put feeding and treatment first. Totals: 218 topics (217 at launch), 425 thriving requirements, up to +30% fertility, up to +75% immunity.
 _source: doctor Branch C 2026-10-19 [https://wikily.gg/planet-zoo-2/research; https://wikily.gg/planet-zoo-2/research/wild-boar; https://wikily.gg/planet-zoo-2/research/aquatic-toy-enrichments; https://wikily.gg/planet-zoo-2/research/amoebiasis] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`
 
 | Tree | Topics | Levels per topic | What a level unlocks |
 |---|---|---|---|
-| Species Research | 136 (one per species) | 3 to 6: 3 levels for 8 species, 4 levels for 43, 5 for 33, 6 for 52 | thriving requirements, fertility +15% then +30%, the species fact sheet (an education topic), release groups |
+| Species Research | 137 (one per species; the level split in the next column is the launch 136, the Cheetah adds a 6-level topic) | 3 to 6: 3 levels for 8 species, 4 levels for 43, 5 for 33, 6 for 52 | thriving requirements, fertility +15% then +30%, the species fact sheet (an education topic), release groups |
 | Disease Research | 52 | 3 | Level 1 Advanced Diagnosis (+25% immunity, lower lethality); Level 2 Advanced Treatment (+50%); Level 3 Advanced Pharmacology (+75%); applies to every species that can catch the disease |
 | Enrichment Research | 22 (12 toys, 10 feeders) | 1 | a set of toys or feeders: 84 enrichment items in total |
 | Education Research | 7 | 1 | education topics or stations: 37 topics and 8 stations across the 7 topics |
@@ -55,7 +55,9 @@ _source: doctor Branch C 2026-10-19 [https://www.planetzoogame.com/en-US/2/playe
 
 > **Cross-system dependency** -- see `../dependencies.md` DEP-026: Accreditation tiers hand out the Research Network pieces.
 
-Release groups are enabled by research for 109 species and need no research for 27 species (Wikily species page); Wild Boar and Aardvark are among the 27. Fertility and the fact sheet are not gated by any reserve on the pages read.
+> **Cross-system dependency** -- see `../dependencies.md` DEP-030.
+
+Release groups are enabled by research for 109 species and need no research for 27 species (Wikily species page); Wild Boar and Aardvark are among the 27 (the 2026-12-08 re-read could not find the 109 and reads the 27 as a Mixed Group count; see "Contradictions and gaps" below). Fertility and the fact sheet are not gated by any reserve on the pages read.
 _source: doctor Branch C 2026-10-19 [https://wikily.gg/planet-zoo-2/research/species; .../research/wild-boar; https://wikily.gg/planet-zoo-2/release-groups/aardvark] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`
 
 > **Cross-system dependency** -- see `../dependencies.md` DEP-023: a species' release groups unlock at a research level.

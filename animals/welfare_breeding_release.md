@@ -48,6 +48,9 @@ All modes unless noted. Every claim carries its own `_source:` line.
   _source: P1 result 2026-10-19 [ref 26 (thegameswiki.com animals-and-welfare); ref 32 (primagames.com, 13 Oct 2026); ref 8 (wikily.gg/planet-zoo-2/conservation-projects)] · capture: browser_fetch (refs 26, 8) / web_fetch (ref 32) · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Contradicted across sources -- see notes]`
 - Update from the 2026-12-08 research: both routes exist. Quick Release applies to any eligible animal not bought with cash and is available for every animal, including species that cannot live in a Wildlife Reserve; it pays a fixed number of Conservation Credits and removes the animal for good. A Release Group into a reserve needs a suitable reserve, research and a qualifying group. Animals bought with cash cannot be released to the wild (reserve) but their offspring can. Wikily words the three exits as "Quick Trade (for cash), Quick Release (for CC) or Rehome (for a fee)". The working reading above stands; the "Contradiction" is two different actions.
   _source: doctor result 2026-12-08 [allthings.how Conservation Credits guide; Wikily animals page; Wikily game-modes page] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Corroborated: 2 sources, 1 language -- below 5-source floor]`
+
+> **Cross-system dependency** -- see `../dependencies.md` PON-003.
+
 - Releasable species per reserve: `reserve_releases.md`.
 
 > **Cross-system dependency** -- see `../dependencies.md` DEP-010.

@@ -262,7 +262,7 @@ Moved to `../mechanics.md` ("Franchise accreditation gates (P2)").
 | 6 | Java / Rural France / Mountain Forests | Bronze in Sumatra Reserve | Sumatra Reserve | yes | |
 | 7 | Sweden Reserve | Silver in Sumatra Reserve AND 11 Bronze | Sumatra Silver (6 Camera Traps, 8 Release Groups, Tapir/Siamang/Sun Bear releases) | yes | spoiler: story |
 | 11 | Great Rift Valley Gold | key: unknown (Gold list not captured) | key: unknown | key: unknown | gap |
-| 12 | Wildlife Reserve release group | the species' release requirements met (ecosystems Established, roles) | reserve ecosystem work | blocked groups show their missing requirement | |
+| 12 | Wildlife Reserve release group | the species' release requirements met (an Established ecosystem or, for some species, a Flourishing one; roles) | reserve ecosystem work | blocked groups show their missing requirement | |
 | 13 | Research-level objectives (e.g. Hawksbill Turtle level 4) | research levels | Hub research | n/a | pointer only; see `../items/upgrades.md` |
 
 _source: P2 result 2026-10-19 [P2 refs 3-20, 25-30, 36] · capture: browser_fetch / web_fetch · confidence: medium (rows 3 and 5-7: medium or low as flagged) · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`. Keys are taken only from the matching source rows; none derived from lock names.

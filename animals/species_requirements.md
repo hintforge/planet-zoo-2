@@ -9,6 +9,8 @@ _source: doctor result 2026-12-08 [Wikily research and animals pages] · capture
 
 Each value is Wikily's own figure at the page date; none is corroborated by a second publication, and 1.0.10 and 1.0.13 changed habitat and thriving requirements without publishing the new numbers (see `../mechanics.md`).
 
+**Role split (zipper 2026-12-08, accepted as design):** this file owns per-species care data (habitat, diet, social and breeding, research levels and release requirements as printed on one species page) for the three species read whole. `../items/research_tree.md` owns the research trees and the gate counts, `reserve_ecosystems.md` owns the ecosystem side and the nine species read from it, and `accreditation.md` owns the tier of every species; the Cheetah's tier is stated here and in `accreditation.md` and agrees.
+
 ## Cheetah
 
 Habitat: barrier grade 2 of 5, minimum height 3 m, climb proof not needed, water barrier not allowed. Land area 705 m2 plus 110 m2 per extra animal; shelter 10 m2 per animal. Temperature 14 to 41 C; plant coverage 0 to 30%; dislikes rain and snow. Terrain bands: Grass 30-80%, Rock 0-20%, Sand 0-20%, Soil 20-70%, Waterlogged 0-10%. Biomes Desert and Grassland; regions Africa and Asia. Shoulder height 85 cm. Colourmorphs Spotless and King Morph. IUCN Vulnerable, wild population 6,500.
@@ -28,6 +30,12 @@ _source: doctor result 2026-12-08 [Wikily Cheetah page] · capture: web_fetch ·
 
 Late-game research and release (puzzle-tier 2, because it names a chapter-4 reserve): research level 4 (thriving requirement 3: Food Grade 2 plus Fertility Level 1, +15% fertility) is gated on an Observation Network (an Observation Platform) in Tanzania Reserve and the species released in Tanzania Reserve. Suitable reserves are Great Rift Valley Reserve and Tanzania Reserve (Frontier: "Great Rift Valley and Tanzania Wildlife Reserves"). Release groups: Solitary Female (1 female), Solitary Male (1 male) and Male Coalition (3 males). Release requirements: ecosystem either Grassland or Shrubland, Flourishing Savannah, and the species role Small Prey filled; required research level for release 3.
 _source: doctor result 2026-12-08 [Wikily Cheetah page; official Update 1.0.13 notes and Free Update 1 news post (the two reserves)] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Single source -- verify · class:community-wiki]` (the reserves are also official wording; the level 4 gate and release requirements are Wikily only)
+
+> **Cross-system dependency** -- see `../dependencies.md` DEP-012.
+
+> **Cross-system dependency** -- see `../dependencies.md` DEP-028.
+
+> **Cross-system dependency** -- see `../dependencies.md` DEP-023: a species' release groups unlock at a research level.
 
 Not found: the Conservation Credit value of a Cheetah release (values are per animal, by genetics and appeal, and shown in the release panel) and any Career objective that names the Cheetah (no Career page read does; Wikily's page for the chapter-4 reserve level lists its release objectives without it).
 _source: doctor result 2026-12-08 [absence statement; Wikily Cheetah, community challenges and the chapter-4 reserve career pages; allthings.how Conservation Credits guide] · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Hypothesis -- unverified]`

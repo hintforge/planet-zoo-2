@@ -7,8 +7,8 @@ Lookup hub for item-class content. Stage 0 marked `upgrades` present; weapons, a
 
 | File | Content | Status |
 |---|---|---|
-| `upgrades.md` | research trees (217 topics), field research, conservation projects | research-integrated |
-| `research_tree.md` | the 217 research topics by tree: levels, what each level unlocks, research gates, level-by-level text for 22 topics; its species research levels feed the interactive Accreditation tree, `../artifacts/accreditation_tree.html` | research-integrated |
+| `upgrades.md` | research trees (218 topics), field research, conservation projects | research-integrated |
+| `research_tree.md` | the 218 research topics by tree: levels, what each level unlocks, research gates, level-by-level text for 22 topics; its species research levels feed the interactive Accreditation tree, `../artifacts/accreditation_tree.html` | research-integrated |
 | `support_items.md` | staff, facilities, enrichment, barriers, rides (category counts only) | research-integrated |
 | `builds.md` | habitat and zoo design patterns | research-integrated |
 
