@@ -57,7 +57,7 @@ _source: doctor Branch C 2026-10-19 [https://www.planetzoogame.com/en-US/2/playe
 
 > **Cross-system dependency** -- see `../dependencies.md` DEP-030.
 
-Release groups are enabled by research for 109 species and need no research for 27 species (Wikily species page); Wild Boar and Aardvark are among the 27 (the 2026-12-08 re-read could not find the 109 and reads the 27 as a Mixed Group count; see "Contradictions and gaps" below). Fertility and the fact sheet are not gated by any reserve on the pages read.
+Release groups are enabled by research for 109 species and need no research for 27 species (Wikily species page); Wild Boar and Aardvark are among the 27 (the 2026-12-08 re-read could not find the 109 and reads the 27 as a Mixed Group count; see "Contradictions and gaps" below). Fertility and the fact sheet are not gated by any reserve on the launch pages read (2026-10-19); one species page read later gates its level-4 fertility bonus on a reserve (see `../animals/species_requirements.md`), so check each species' own research page.
 _source: doctor Branch C 2026-10-19 [https://wikily.gg/planet-zoo-2/research/species; .../research/wild-boar; https://wikily.gg/planet-zoo-2/release-groups/aardvark] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`
 
 > **Cross-system dependency** -- see `../dependencies.md` DEP-023: a species' release groups unlock at a research level.
