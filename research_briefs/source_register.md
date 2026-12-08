@@ -117,3 +117,17 @@ Captured 2026-10-19 unless noted; English unless noted. Added 2026-10-19 by the 
 - P1: 55 facts; 53 resolve to a numbered reference (all traceable via the list above); 1 site-named; 1 count-only; 0 direct page URLs; 58 distinct URLs in the file; 37 reference entries.
 - P2: 85 facts; 85 count-only; 0 traceable (the script did not recognize P2's "refs N, N" table cells, and the file's own reference list has 50 entries and 54 distinct URLs); 1 off-list reference kind. The numbered references in the corpus claims above were resolved by hand from P2's per-row "Refs" cells, so the script's 0 traceable understates P2.
 - A resolvable page reference proves traceability only, not that the source supports the claim.
+
+## Doctor research references, 2026-12-08 (claims from this run cite site names or URLs, not numbers)
+Captured 2026-12-08; English unless noted. Copied from the result file's reference list.
+- Official site, update notes: https://www.planetzoogame.com/en-US/2/updates/1-0-5 (also 1-0-6, 1-0-7, 1-0-8, 1-0-9, 1-0-10, 1-0-11, 1-0-13, 1-0-14), index https://www.planetzoogame.com/en-US/2/updates; Free Update 1 news https://www.planetzoogame.com/2/news/2026-12-02/free-update-1-available-now; help https://www.planetzoogame.com/2/help
+- Wikily: https://wikily.gg/planet-zoo-2/animals/cheetah ; /animals/eurasian-beaver ; /animals/gemsbok ; /accreditation ; /animals ; /updates/1-0-6 ; /known-issues ; /community-challenges ; /game-modes ; /release-groups ; /research ; /exhibit-animals ; the East Africa career page (and its ja locale ?medal=silver) and a chapter-4 level page (Maluku)
+- https://planetzoo2animals.com/accreditation and https://planetzoo2animals.com/updates (page updated 4 Dec 2026)
+- https://planetzoo.net/accreditation/ (updated 23 Oct 2026)
+- https://allthings.how/planet-zoo-2-how-to-unlock-all-animals-and-accreditation-tiers/ ; .../planet-zoo-2-how-to-get-conservation-credits/ ; .../planet-zoo-2-how-to-unlock-all-39-achievements/
+- https://www.whisperofthehouse.com/planet-zoo-2/franchise-accreditation ; .../career-chapter-2
+- https://bloxodes.com/articles/planet-zoo-2-free-update-1 ; https://www.thesixthaxis.com/2026/12/03/planet-zoo-2-free-update-1-gives-the-game-a-nice-winter-coat-and-cheetahs/ ; https://pz2guide.com/patch-notes/ ; https://thegameswiki.com/planet-zoo-2/wiki/patch-notes
+- Achievements: https://steamdb.info/app/3219030/stats/ ; https://steamcommunity.com/achievements/3219030 ; https://www.exophase.com/game/planet-zoo-2-steam/achievements/ ; https://store.epicgames.com/achievements/planet-zoo-2-cbdaa7 ; https://vgtimes.ru/games/planet-zoo-2/achievements-and-trophies/ (Russian site, English text)
+- Steam: store search https://store.steampowered.com/api/storesearch/?term=planet%20zoo%202&l=english&cc=us ; discussions https://steamcommunity.com/app/3219030/discussions/ ; guides https://steamcommunity.com/app/3219030/guides/
+- Playnews (French originals read machine-translated): https://www.playnews.gg/en/guides/aquarium-temperature-in-planet-zoo-2-why-is-it-stuck-and-how-do-you-adjust-it ; https://www.playnews.gg/de/guides/akkreditierungsstufe-in-planet-zoo-2-so-steigt-ihr-auf-und-schaltet-mehr-tiere-frei
+- https://www.noobfeed.com/articles/planet-zoo-2-find-all-maps ; https://www.magicgameworld.com/planet-zoo-2-pc-controls-guide-keyboard-mouse-shortcuts/ ; YouTube search listing https://www.youtube.com/results?search_query=planet+zoo+2+career+gold+walkthrough (titles only); https://www.reddit.com/r/PlanetZoo/ (canonical; source unreachable)

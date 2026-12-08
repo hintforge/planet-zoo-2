@@ -3,12 +3,12 @@
 **status:** research-integrated
 **last_reconciled:** 2026-12-08
 
-Corpus-declared extension (not one of the six canonical vector extensions): species care, habitat needs and welfare facts. Per-species files were NOT created: P1 captured the roster and mechanisms but no per-species habitat requirements, so a file per species would be an empty stub (deferred). The doctor research of 2026-12-08 read three species pages (the Cheetah, the Eurasian Beaver and the Gemsbok); they sit together in `species_requirements.md`.
+Corpus-declared extension (not one of the six canonical vector extensions): species care, habitat needs and welfare facts. Per-species files were NOT created: P1 captured the roster and mechanisms but no per-species habitat requirements, so a file per species would be an empty stub (deferred). The doctor research of 2026-12-08 read three species pages; they sit together in `species_requirements.md`.
 
 | File | Content | Status |
 |---|---|---|
 | `roster.md` | 130 base species at launch (130 located) plus the Cheetah (Update 1.0.13; 131 base, 137 with the six Deluxe species), Deluxe-list contradiction | research-integrated |
-| `species_requirements.md` | habitat, diet, social, research and release data for the Cheetah, Eurasian Beaver and Gemsbok (3 of 137 species read) | research-integrated |
+| `species_requirements.md` | habitat, diet, social, research and release data for the Cheetah and two other species (3 of 137 species read) | research-integrated |
 | `welfare_breeding_release.md` | welfare mechanism, nesting and breeding, release rules | research-integrated |
 | `aquariums_and_aviaries.md` | water types, filtration, shoals, aviary construction | research-integrated |
 | `reserve_releases.md` | releasable species per Wildlife Reserve | research-integrated |

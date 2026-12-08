@@ -147,7 +147,7 @@ _source: doctor Branch C 2026-10-19 [https://gamerant.com/accreditation-planet-z
 
 ## Species table: tiers 4 and 5 (late-game, puzzle-tier 2)
 
-Rows with a Franchise or Career tier of 4 or 5. Franchise tier 4 and 5 were, at the time of the sources, the "2 zoos with 3 Reputation stars and 2 or 3 reserves with 3 Biodiversity stars" tiers; Update 1.0.6 lowered tier 5 by one zoo and one reserve (see `../mechanics.md`, F6 and F7).
+Rows with a Franchise or Career tier of 4 or 5. Franchise tier 4 and 5 were, at the time of the sources, the "2 zoos with 3 Reputation stars and 2 or 3 reserves with 3 Biodiversity stars" tiers; Update 1.0.6 lowered tier 5 by one zoo and one reserve and the Tier 4 reserve star level from 4 to 3 (the post-1.0.6 gate values are in `../mechanics.md`, F6 and F7 and the gate line after them).
 
 | Species | Career tier | Franchise tier | Obtained | Release group (Wikily) | Other gates |
 |---|---|---|---|---|---|

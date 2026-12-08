@@ -4,7 +4,7 @@
 **last_reconciled:** 2026-12-08
 **research_run:** doctor 2026-12-08
 
-Per-species care data read from Wikily's species pages on 2026-12-08 (after Update 1.0.14): the Cheetah (the animal added by Free Update 1), the Eurasian Beaver and the Gemsbok. These are 3 of 137 species; the other 134 pages follow the same layout at https://wikily.gg/planet-zoo-2/animals/<slug> and were not read `[location inventory incomplete]`. Every species page carries: barrier grade and height, land, water, deep-water and shelter area, temperature, plant cover, terrain bands, thriving relationships, research levels 1 to 6 (thriving requirements 1 to 5 and the fertility bonuses) and release groups, plus the Career and Franchise tier. Wikily states 137 species-research topics and 425 thriving requirements in total.
+Per-species care data read from Wikily's species pages on 2026-12-08 (after Update 1.0.14): the Cheetah (the animal added by Free Update 1) and two other species, each in its own section below. These are 3 of 137 species; the other 134 pages follow the same layout at https://wikily.gg/planet-zoo-2/animals/<slug> and were not read `[location inventory incomplete]`. Every species page carries: barrier grade and height, land, water, deep-water and shelter area, temperature, plant cover, terrain bands, thriving relationships, research levels 1 to 6 (thriving requirements 1 to 5 and the fertility bonuses) and release groups, plus the Career and Franchise tier. Wikily states 137 species-research topics and 425 thriving requirements in total.
 _source: doctor result 2026-12-08 [Wikily research and animals pages] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`
 
 Each value is Wikily's own figure at the page date; none is corroborated by a second publication, and 1.0.10 and 1.0.13 changed habitat and thriving requirements without publishing the new numbers (see `../mechanics.md`).
@@ -34,10 +34,10 @@ _source: doctor result 2026-12-08 [absence statement; Wikily Cheetah, community 
 
 ## Eurasian Beaver
 
-Values on Wikily's page, fetched 2026-12-08 (Update 1.0.10 fixed its deep-water space requirement, which had not been calculating correctly; the pre-fix values were not found): land 300 m2 plus 35 m2 per extra animal; water 210 m2 plus 26; deep water 45 m2 plus 15; shelter 5 m2 per animal; plant cover 15 to 100%; temperature -5 to 30 C; terrain Grass, Sand, Soil and Rock 10-60% each, Snow 0-100%, Waterlogged 0-100%; group size 2 to 8; Career tier 2 and Franchise tier 2.
-_source: doctor result 2026-12-08 [Wikily Eurasian Beaver page; official Update 1.0.10 notes (the fix)] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
+Values on Wikily's page, fetched 2026-12-08 (Update 1.0.10 fixed its deep-water space requirement, which had not been calculating correctly; the pre-fix values were not found): land 300 m2 plus 35 m2 per extra animal; water 210 m2 plus 26; deep water 45 m2 plus 15; shelter 5 m2 per animal; plant cover 15 to 100%; temperature -5 to 30 C; terrain Grass, Sand, Soil and Rock 10-60% each, Snow 0-100%, Waterlogged 0-100%; group size 2 to 8; Career tier 2 and Franchise tier 2. The species is a release target in chapter 4 (puzzle-tier 2), so the whole entry is tagged puzzle-tier 2.
+_source: doctor result 2026-12-08 [Wikily Eurasian Beaver page; official Update 1.0.10 notes (the fix)] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Single source -- verify · class:community-wiki]`
 
-Release (puzzle-tier 2, names chapter 2 to 4 reserves): release reserves are Scottish Highlands, Sweden Reserve and Poland Reserve, and the species needs a Lake or Fen Wetland.
+Release (names chapter 2 to 4 reserves): release reserves are Scottish Highlands, Sweden Reserve and Poland Reserve, and the species needs a Lake or Fen Wetland.
 _source: doctor result 2026-12-08 [Wikily Eurasian Beaver page] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Single source -- verify · class:community-wiki]`
 
 ## Gemsbok
