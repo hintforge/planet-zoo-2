@@ -1,7 +1,7 @@
 # Planet Zoo 2 -- Species roster
 
 **status:** research-integrated
-**last_reconciled:** 2026-10-19
+**last_reconciled:** 2026-12-08
 **research_run:** P1 2026-10-19
 
 **Role split (zipper 2026-10-19, accepted as design):** this file owns the species list by class and the base-versus-Deluxe split; `accreditation.md` owns which Accreditation tier adds each species (it repeats the species names as its row keys).
@@ -44,6 +44,9 @@ The Russian review mentions "bichirs" and "American manatees" among shown aquari
 _source: P1 result 2026-10-19 [ref 36 (securitylab.ru blog review); ref 26 (thegameswiki.com animals-and-welfare)] · capture: web_fetch (ref 36) / browser_fetch (ref 26) · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Hypothesis -- unverified]`
 
 ## Missing species (common-assumption check)
+The Cheetah, one of the first-game animals the early review below counts as absent, was added as a free new animal by Free Update 1 (Update 1.0.13, 2 Dec 2026). The 130 / 136 species counts in this file are the launch roster and were not recounted; the Cheetah's Accreditation tier, edition, habitat needs and release details are not yet researched.
+_source: official Update 1.0.13 notes, planetzoogame.com, 2026-12-02, read 2026-12-08 (https://www.planetzoogame.com/en-US/2/updates/1-0-13) · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:official-pr]`
+
 An early review counted 30+ familiar land animals from the first game absent from the base roster, including cheetah, okapi, bonobo and American bison [ref 36, translated from: Russian].
 _source: P1 result 2026-10-19 [ref 36 (securitylab.ru blog review)] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:editorial-non-en]`
 

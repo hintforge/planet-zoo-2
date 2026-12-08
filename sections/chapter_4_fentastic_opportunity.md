@@ -1,7 +1,7 @@
 # Planet Zoo 2 -- Career chapter 4: FENtastic Opportunity
 
 **status:** research-integrated
-**last_reconciled:** 2026-10-19
+**last_reconciled:** 2026-12-08
 **research_run:** P1 2026-10-19
 **mode:** Career. Levels: Maluku Islands (c4_mal), Poland Reserve (c4_pol), Tanzania Reserve (c4_tan), Channel Islands (c4_chi), Swiss Alps (c4_swi), Singapore (c4_sgp). Unlock edges: `career_progression.md`.
 
@@ -42,6 +42,8 @@ _source: P1 result 2026-10-19 [ref 25 (wikily.gg/planet-zoo-2/career/tanzania-re
 ## Not Much To Sea (Channel Islands)
 Zoo, Temperate, $45,000, May Year 1, 18 objectives; an empty site for a "utopian zoo" [ref 22].
 _source: P1 result 2026-10-19 [ref 22 (wikily.gg/planet-zoo-2/career/channel-islands)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Single source -- verify · class:community-wiki]`
+- Fix (Update 1.0.6, 23 Oct 2026): sending exhibit species to and from storage used to stop them counting toward objectives; fixed.
+  _source: official Update 1.0.6 notes, planetzoogame.com, read 2026-12-08 (https://www.planetzoogame.com/en-US/2/updates/1-0-6) · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Single source -- verify · class:official-pr]`
 - Bronze: 1 terrestrial, 1 avian and 1 aquatic habitat species; 4 terrestrial exhibit species; 95% average welfare; 75% guest happiness with 350+ guests; **no protesters for a season**; a 4-star inspection report; 3-star reputation.
   _source: P1 result 2026-10-19 [ref 22 (wikily.gg/planet-zoo-2/career/channel-islands)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Single source -- verify · class:community-wiki]`
 - Inspections run every 2 seasons later in Bronze, every 8 at Silver, and switch off after Gold.

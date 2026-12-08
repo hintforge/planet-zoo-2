@@ -1,7 +1,7 @@
 # Planet Zoo 2 -- Career chapter 3: Claws and Effect
 
 **status:** research-integrated
-**last_reconciled:** 2026-10-19
+**last_reconciled:** 2026-12-08
 **research_run:** P1 2026-10-19
 **mode:** Career. Levels: Sumatra Reserve (c3_sum), Java (c3_java), Rural France (c3_fra), Mountain Forests (c3_mtf), Sweden Reserve (c3_swe). Unlock edges: `career_progression.md`.
 
@@ -65,6 +65,8 @@ P2's Bronze lists agree with the P1 lists above.
 _source: P2 result 2026-10-19 [Whisper of the House chapter 3, P2 ref 29; Wikily P2 refs 9-13] · capture: web_fetch (P2 ref 29) / browser_fetch (P2 refs 9-13) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`
 
 **Sumatra Reserve** (the only chapter 3 level with a mandatory return trip)
+- Fixes (official notes): Update 1.0.5 (16 Oct 2026) stopped boxed animals appearing when the level loads; Update 1.0.8 (29 Oct 2026) fixed a progress blocker when restarting the scenario after receiving the Asian Small-Clawed Otter release group.
+  _source: official Update 1.0.5 and 1.0.8 notes, planetzoogame.com, read 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:official-pr]`
 - Silver (Whisper): release a Malayan Tapir Maternal Family Group, a Siamang and a Sun Bear; 8 released Release Groups in total; place 6 Camera Traps for Research Rating. Silver (after the three Bronze-unlocked levels) plus 11 Bronze in total unlocks Sweden Reserve.
   _source: P2 result 2026-10-19 [Whisper of the House chapter 3, P2 ref 29; Wikily P2 ref 9] · capture: web_fetch (P2 ref 29) / browser_fetch (P2 ref 9) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`
 - Notes: the river needs real water, not just a painted zone; the gifted parakeet group needs nesting. Staff hiring not allowed; inspections off.

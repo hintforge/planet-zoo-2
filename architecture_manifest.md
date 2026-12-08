@@ -1,7 +1,7 @@
 # Planet Zoo 2 -- Architecture manifest (nav skipped)
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-10-19
+**last_reconciled:** 2026-12-08
 **research_run:** P1 + P2 2026-10-19
 
 Root manifest for a sanctioned nav-skip corpus (Stage 0 game-type signal: narrative-no-nav; localization class: none). The five spatial primitives (zone graph, chapter-zone mapping, optional content, support topology, locks and keys) are intentionally absent, not missing.
@@ -10,9 +10,9 @@ Root manifest for a sanctioned nav-skip corpus (Stage 0 game-type signal: narrat
 
 ```
 corpus-core-version: 6
-game-version: "latest"
+game-version: "1.0.14"
 game-version-platform: "PC / Steam"
-game-version-as-of: 2026-10-19
+game-version-as-of: 2026-12-08
 vector-extensions: animals
 ```
 

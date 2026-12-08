@@ -1,7 +1,7 @@
 # Planet Zoo 2 -- Achievements
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-10-19
+**last_reconciled:** 2026-12-08
 **research_run:** P1 2026-10-19 (cross-checked against P2 2026-10-19)
 **stub_source:** Steam (names via a vgtimes.ru mirror; re-checked 2026-10-19 against the us.gamesplanet.com Steam-key community achievements page, a Steam list mirror; the canonical Steam stats page for Planet Zoo 2 was not found at ingestion: the Steam stats URL returned by search was the first game's, app 703080; the doctor run 2026-10-19 found it at steamcommunity.com/stats/3219030/achievements, where 26 of the 39 names loaded and all 26 match this file, the other 13 did not load)
 **stub_fetched:** 2026-10-19
@@ -244,6 +244,8 @@ _source: P1 result 2026-10-19 [refs 3, 8] · capture: browser_fetch (refs 3, 8) 
 - **deferred-to:** P3
 - **deferred-reason:** the per-species topic set is not enumerated (members are not individual claims); P3 skipped at setup
 _source: P1 result 2026-10-19 [refs 3, 4] · capture: browser_fetch (refs 3, 4) · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]` (refs 3, 4 are both Wikily pages, counted as one source)
+- Update 1.0.10 (9 Nov 2026) fixed this achievement ("Did you know?" in the notes) not unlocking after its requirements were met; before that patch a completed set could fail to unlock it.
+  _source: official Update 1.0.10 notes, planetzoogame.com, read 2026-12-08 (https://www.planetzoogame.com/en-US/2/updates/1-0-10) · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:official-pr]`
 
 ### Good Start…
 - **id:** good_start

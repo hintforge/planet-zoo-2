@@ -1,7 +1,7 @@
 # Planet Zoo 2 -- Career progression (sites, unlock edges, Accreditation)
 
 **status:** research-integrated
-**last_reconciled:** 2026-10-19
+**last_reconciled:** 2026-12-08
 **research_run:** P1 2026-10-19
 **mode:** Career (offline). Franchise and Sandbox rules are in `../mechanics.md`.
 
@@ -244,6 +244,8 @@ Moved to `../mechanics.md` ("Franchise accreditation gates (P2)").
   _source: P2 result 2026-10-19 [GamerBlurb P2 ref 35; Insider Gaming P2 ref 36; Reddit launch-day thread P2 ref 40] · capture: web_fetch (P2 refs 35, 36) / browser_fetch (P2 ref 40) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`
 - Autosave / manual save / quicksave: one low-reliability source (planet-zoo2.wiki, P2 ref 46, which contradicts others on Franchise) claims an autosave slot, a manual slot, saves every 5 minutes, quicksave F5 and a ten-save cap; treat as unverified. Save-point names and menu paths: `unknown`.
   _source: P2 result 2026-10-19 [planet-zoo2.wiki P2 ref 46] · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Hypothesis -- unverified]`
+- Saves, patch changes (official notes): 1.0.6 fixed the autosave timer resetting whenever the Planet Hub was opened (which stopped autosaves firing); 1.0.8 changed the save menu so that, once loaded into a location, it lists that location's saves separately and highlights the loaded save, and Franchise save slots stopped reordering by last played; 1.0.10 added an Autosave Frequency slider and made Workshop saves and autosaves appear under "Saves in this location" in Sandbox; 1.0.8 and 1.0.13 added protections against losing progress or animals. Hotfix 1.0.7 (23 Oct): if the Resume button on a Franchise save fails with a connection error, restart and enter the mode from its main-menu button instead; saves were not lost.
+  _source: official Update 1.0.6, Hotfix 1.0.7, 1.0.8, 1.0.10 and 1.0.13 notes, planetzoogame.com, read 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:official-pr]`
 - A launch-day Reddit post confirms a saving progress bar appears when exiting to the main menu (P2 ref 40).
   _source: P2 result 2026-10-19 [Reddit launch-day thread P2 ref 40] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:forum]`
 

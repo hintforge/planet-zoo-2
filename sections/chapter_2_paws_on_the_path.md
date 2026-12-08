@@ -1,7 +1,7 @@
 # Planet Zoo 2 -- Career chapter 2: Paws on the Path
 
 **status:** research-integrated
-**last_reconciled:** 2026-10-19
+**last_reconciled:** 2026-12-08
 **research_run:** P1 2026-10-19
 **mode:** Career. Levels: Nordic Fjords (c2_nfj), South East Wales (c2_sew), New England (c2_neng), Scottish Highlands (c2_sco), South Africa (c2_saf). Unlock edges: `career_progression.md`.
 
@@ -83,8 +83,8 @@ _source: P2 result 2026-10-19 [Whisper of the House chapter 2, P2 ref 28 (first 
 **Nordic Fjords** (26 objectives; Silver/Gold list not captured)
 - Gate order: Moon Jelly Exhibit and adoption; Aquarium Staff Gate on the path network; Water Filter + Power Generator, temperature 28 C (a red "Water Filter Not Powered" warning means it is unpowered); Golden Trevallies and Hawksbill Turtles (supplied, pre-cleared, no Quarantine); hire 1 Vet; wait for the Vet to heal the Manatee and return it; then the "Travel to South East Wales via the Hub" step, which carries the "at least 5 Career medals" condition.
   _source: P2 result 2026-10-19 [Wikily P2 ref 4; Whisper of the House chapter 2, P2 ref 28 (first part read)] · capture: browser_fetch (P2 ref 4) / web_fetch (P2 ref 28) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
-- Bug: the Moon Jelly objective can fail to register even with exhibit and animal placed; a player-reported workaround is leaving to the main menu and continuing the existing save; the 1.0.4 notes do not mention a fix [P2 ref 38].
-  _source: P2 result 2026-10-19 [dtgre.com Moon Jelly objective fix page, P2 ref 38] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`
+- Bug: the Moon Jelly objective can fail to register even with exhibit and animal placed; a player-reported workaround is leaving to the main menu and continuing the existing save; the 1.0.4 notes do not mention a fix [P2 ref 38]. Update 1.0.5 (16 Oct 2026) fixed a related softlock (deleting the Moon Jelly Exhibit before the objective) by making the exhibit a placeable item again, so a deleted exhibit can be put back; it does not claim to fix the failure to register.
+  _source: P2 result 2026-10-19 [dtgre.com Moon Jelly objective fix page, P2 ref 38]; official Update 1.0.5 notes, planetzoogame.com, read 2026-12-08 · capture: web_fetch / browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`
 - Hiring: not allowed at the start; later in Bronze vets only; a keeper cannot be hired until Silver.
   _source: P2 result 2026-10-19 [Wikily P2 ref 4; Whisper of the House chapter 2, P2 ref 28 (first part read)] · capture: browser_fetch (P2 ref 4) / web_fetch (P2 ref 28) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
 
@@ -103,6 +103,8 @@ _source: P2 result 2026-10-19 [Whisper of the House chapter 2, P2 ref 28 (first 
   _source: P2 result 2026-10-19 [Whisper of the House chapter 2, P2 ref 28; Wikily P2 ref 6] · capture: web_fetch (P2 ref 28) / browser_fetch (P2 ref 6) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
 
 **Scottish Highlands**
+- Softlock fix (Update 1.0.8, 29 Oct 2026): the Blueprint toggle could stay off and stop research equipment being placed here; fixed. If research equipment will not place on an older save, check the Blueprint toggle.
+  _source: official Update 1.0.8 notes, planetzoogame.com, read 2026-12-08 (https://www.planetzoogame.com/en-US/2/updates/1-0-8) · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:official-pr]`
 - Warning: a release can stay blocked even after an ecosystem shows Established, because Short Grass can fall below its requirement and re-invalidate it [P2 ref 28].
   _source: P2 result 2026-10-19 [Whisper of the House chapter 2, P2 ref 28 (first part read)] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`
 

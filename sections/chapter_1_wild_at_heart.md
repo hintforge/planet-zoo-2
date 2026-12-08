@@ -1,7 +1,7 @@
 # Planet Zoo 2 -- Career chapter 1: Wild At Heart
 
 **status:** research-integrated
-**last_reconciled:** 2026-10-19
+**last_reconciled:** 2026-12-08
 **research_run:** P1 2026-10-19
 **mode:** Career. Levels: Great Rift Valley Reserve (c1_grv), East Africa (c1_eaf). Unlock edges: `career_progression.md`.
 
@@ -65,6 +65,8 @@ _source: P2 result 2026-10-19 [Whisper of the House chapter 1, P2 ref 27; Wikily
   _source: P2 result 2026-10-19 [Whisper of the House chapter 1, P2 ref 27; Wikily P2 ref 2] · capture: web_fetch (P2 ref 27) / browser_fetch (P2 ref 2) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`
 - Warnings: ageing/breeding, deaths and wild migration are Off at the start and switch on at Gold, which changes the simulation; no bankruptcy risk (unlimited money). A one-zebra photo does not count; approach on foot. East Africa is NOT the Silver trip back: you return here for Silver.
   _source: P2 result 2026-10-19 [Whisper of the House chapter 1, P2 ref 27; Wikily P2 ref 2] · capture: web_fetch (P2 ref 27) / browser_fetch (P2 ref 2) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`
+- Softlock fix (Update 1.0.5, 16 Oct 2026): the Giraffes in this scenario can no longer be "Quick Released" (quick release removed them from storage and left them impossible to place). Do not look for a quick-release shortcut with them.
+  _source: official Update 1.0.5 notes, planetzoogame.com, read 2026-12-08 (https://www.planetzoogame.com/en-US/2/updates/1-0-5) · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:official-pr]`
 - 14 objectives in total; only the 7 Bronze-tab rows were captured.
   _source: P2 result 2026-10-19 [Wikily P2 ref 2] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
 
@@ -77,6 +79,8 @@ _source: P2 result 2026-10-19 [Whisper of the House chapter 1, P2 ref 27; Wikily
   _source: P2 result 2026-10-19 [Whisper of the House chapter 1, P2 ref 27] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`
 - Warning (timing trap): staff hiring is "Not allowed at the start; later in Bronze keepers only, then not allowed; Silver allowed", so hire the extra Keeper inside that window. Death, disease and fights stay off all level.
   _source: P2 result 2026-10-19 [Wikily P2 ref 3; Whisper of the House chapter 1, P2 ref 27] · capture: browser_fetch (P2 ref 3) / web_fetch (P2 ref 27) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`
+- Softlock fix (Update 1.0.5, 16 Oct 2026): opening the Animal Trading menu while the Shoebill adoption is being talked about no longer freezes progress. Wait for the dialogue to finish before opening the trading menu.
+  _source: official Update 1.0.5 notes, planetzoogame.com, read 2026-12-08 (https://www.planetzoogame.com/en-US/2/updates/1-0-5) · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:official-pr]`
 - 38 objectives in total, 31 Bronze-tab rows visible `[location inventory incomplete]`.
   _source: P2 result 2026-10-19 [Wikily P2 ref 3] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
 - The same unlock was read in Japanese and Brazilian Portuguese Wikily pages (P2 refs 44, 45): both say Bronze in Great Rift Valley; the "at least 2 Career medals" line was not on the East Africa page in any of three languages.
