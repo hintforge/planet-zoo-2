@@ -19,17 +19,17 @@ Nothing is volunteered until you raise a dial. There are no enemies. Later Caree
 ## What's inside
 
 - Welfare, breeding, release, conservation, economy, staff, guests, research, controls and settings.
-- All 136 species and their Accreditation tiers, 18 Career levels across 4 chapters with medal objectives, six Wildlife Reserves with 32 ecosystems, and all 39 achievements.
+- All 137 species and their Accreditation tiers (launch values, plus the Cheetah), 18 Career levels across 4 chapters with medal objectives, six Wildlife Reserves with 32 ecosystems, and all 39 achievements.
 
 ## Coverage gaps
 
-Released 13 October 2026, the game is still being documented. Facts cite sources, usually one or two, and confidence. Missing information says "not documented yet". Give your agent screenshots of the named screens to fill gaps.
+Released 13 October 2026, the game is still being documented; the guide is current to Update 1.0.14 (December 2026). Update 1.0.6 moved some species between tiers and the full new list is not documented yet. Facts cite sources, usually one or two, and confidence. Missing information says "not documented yet". Give your agent screenshots of the named screens to fill gaps.
 
 ## Accreditation tree
 
 ![The Accreditation tree: the Career ladder of tiers on the left, an animal's detail panel on the right](assets/readme-accreditation-tree.png)
 
-Open [`artifacts/accreditation_tree.html`](artifacts/accreditation_tree.html) in any browser. Browse tier requirements, animal unlocks, acquisition gates and release groups. Search and filter Deluxe or releasable animals. Research covers 20 of 136 animals; gaps request screenshots.
+Open [`artifacts/accreditation_tree.html`](artifacts/accreditation_tree.html) in any browser. Browse tier requirements, animal unlocks, acquisition gates and release groups. Search and filter Deluxe or releasable animals. Research covers 20 of 137 animals; gaps request screenshots.
 
 ## Reserve planner
 

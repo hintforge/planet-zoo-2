@@ -197,11 +197,11 @@ def parse_accreditation():
             })
     # guide-declared counts, for cross-checking
     text = "\n".join(lines)
-    exp_f = re.search(r"\((\d+) / (\d+) / (\d+) / (\d+) / (\d+) = 136", text)
+    exp_f = re.search(r"\((\d+) / (\d+) / (\d+) / (\d+) / (\d+) = (\d+)\b", text)
     exp_c = re.search(r"by tier (\d+) of \d+ \(tier 1\), (\d+) of \d+ \(tier 2\), "
                       r"(\d+) of \d+ \(tier 3\), (\d+) of \d+ \(tier 4\)", text)
     expected = {
-        "franchise": [int(x) for x in exp_f.groups()] if exp_f else None,
+        "franchise": [int(x) for x in exp_f.groups()[:5]] if exp_f else None,
         "career": ([int(x) for x in exp_c.groups()] + [0]) if exp_c else None,
     }
     counts = {"career": [0] * 5, "franchise": [0] * 5}
@@ -216,8 +216,33 @@ def parse_accreditation():
         if expected[mode] and expected[mode] != counts[mode]:
             warn("%s per-tier counts %s differ from the guide's stated %s"
                  % (mode, counts[mode], expected[mode]))
-    if len(species) != 136:
-        warn("expected 136 species, parsed %d" % len(species))
+    launch_total = int(exp_f.group(6)) if exp_f else None
+    if launch_total is None:
+        warn("launch species total (= N) not found in accreditation.md")
+    elif len(species) != launch_total:
+        warn("expected %d launch species, parsed %d" % (launch_total, len(species)))
+    # Species added after launch (the Cheetah, Free Update 1). The launch tables are not
+    # rewritten, so read its tiers from the "After launch" section and add it to the list.
+    mc = re.search(r"the Cheetah is Career tier (\d) and Franchise tier (\d)", text)
+    mr = re.search(r"The roster is (\d+) species", text)
+    if mc:
+        cc, cf = int(mc.group(1)), int(mc.group(2))
+        counts["career"][cc - 1] += 1
+        counts["franchise"][cf - 1] += 1
+        species.append({
+            "name": "Cheetah", "slug": "cheetah", "career": cc, "franchise": cf,
+            "obtained": "trade", "release": "yes",
+            "release_raw": "yes (Update 1.0.13 animal; Wikily lists 105 releasable species after it)",
+            "other": "release group needs research level 3",
+            "deluxe": False, "release_research_level": 3, "release_no_research": False,
+            "spoiler": "progression",
+            "src": {"tier": [link("https://wikily.gg/planet-zoo-2/animals/cheetah")],
+                    "release": [], "deluxe": []},
+        })
+    else:
+        warn("Cheetah tiers not found in the After launch section of accreditation.md")
+    if mr and int(mr.group(1)) != len(species):
+        warn("guide says the roster is %s species, page has %d" % (mr.group(1), len(species)))
 
     how_text, how_src = para_after_start(lines, "Every species is obtained by adopting")
     how = how_text.split("tier lock.")[0] + "tier lock." if "tier lock." in how_text else how_text
@@ -331,12 +356,26 @@ def parse_gates(reg, species_total):
             n = int(mm.group(1))
             detail = re.sub(r"\(P2 refs?[^)]*\)", "", r[2])
             detail = re.sub(r"\(spoiler[^)]*\)", "", detail).strip()
-            req, _, rest = detail.partition(":")
+            # Drop parenthetical commentary (patch notes, count notes), then split the gate
+            # condition (first sentence, or up to ':') from what the tier adds.
+            plain = detail
+            while re.search(r"\([^()]*\)", plain):
+                plain = re.sub(r"\s*\([^()]*\)", "", plain)
+            mcut = re.search(r":|\.\s", plain)
+            req = plain[:mcut.start()] if mcut else plain
             req = re.sub(r"(\d+ (?:Reputation|Biodiversity))(?! stars)", r"\1 stars", req.strip())
-            rest = re.sub(r"^\s*\+\d+ species( including [^,]+)?,?\s*", "", rest).strip()
+            rest = plain[mcut.end():] if mcut else ""
+            mstar = re.search(r"(?:Zoo star level|Star levels): (\d)\b.*?, (\d) on ", rest)
+            ms = re.search(r"\+\d+ species( at launch)?( including [^,]+)?", rest)
+            if ms:
+                rest = rest[ms.end():]
+            rest = re.sub(r"\s+", " ", rest).strip(" ,")
             rest = re.sub(r"(\+\d+ \w+), (\+\d+ \w+) marketing( slots?)?",
                           r"\1 and \2 marketing slots", rest)
             extras = [x.strip() for x in rest.split(",") if x.strip()]
+            if mstar:
+                extras.append("Sources disagree on the star level (%s on the newest "
+                              "pages, %s on earlier guides); not settled" % (mstar.group(1), mstar.group(2)))
             refs = [int(x) for x in re.findall(r"P2 refs? ([\d, ]+)", r[2])
                     for x in re.split(r"[, ]+", x) if x]
             if not refs:

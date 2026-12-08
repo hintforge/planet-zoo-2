@@ -11,7 +11,7 @@ Both pages have gaps the guide has not read yet, marked on the page. A player wh
 
 Which animals each Accreditation tier adds, in Career and in Franchise, as a ladder from the first tier to the last, with the number of animals per tier. Search by name, filter to Deluxe-only or to animals with a release group, and tap an animal for its tier in both modes, how to get it, other gates, release group and research levels. Career tier gates are described by medal counts only; where a research gate names a Wildlife Reserve beyond the first chapter, the name sits behind a "Show which one" button.
 
-Research levels are filled in for the animals the guide has documented (the page shows the count, "Research documented for N of 136 species"). Every other animal shows an empty slot with the level structure the guide does know.
+Research levels are filled in for the animals the guide has documented (the page shows the count, "Research documented for N of 137 species"). Every other animal shows an empty slot with the level structure the guide does know.
 
 ### Adding an animal's research levels (screenshots first)
 
