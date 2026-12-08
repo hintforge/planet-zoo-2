@@ -1,7 +1,7 @@
 # Planet Zoo 2 -- Builds (habitat and zoo design patterns)
 
 **status:** research-integrated
-**last_reconciled:** 2026-10-19
+**last_reconciled:** 2026-12-08
 **research_run:** P1 2026-10-19
 
 There is no combat build system; "builds" here are layout and design patterns. Mainstream guide coverage was thin six days after launch, so the patterns below come from Career objectives (which encode the designers' intended solutions) and reviews. Patterns are advice, not verified facts; the factual statements inside them carry their own tags. Every pattern carries its own `_source:` line.
@@ -42,5 +42,5 @@ Aggregated in `../achievements.md`.
   _source: P1 result 2026-10-19 [refs 3, 28, 29] · capture: browser_fetch (ref 3) / web_fetch (refs 28, 29) · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · achievement: long_distance_builder · achievement-hidden: yes · trigger_type: threshold_ `[Corroborated: 3 sources, 1 language -- below 5-source floor]`
 - 5-star Education Rating in a non-Sandbox zoo.
   _source: P1 result 2026-10-19 [refs 3, 29] · capture: browser_fetch (ref 3) / web_fetch (ref 29) · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · achievement: lessons_learned · achievement-hidden: yes · trigger_type: mastery_ `[Corroborated: 2 sources, 1 language -- below 5-source floor]`
-- Set up an Educational Tour (sources disagree).
-  _source: P1 result 2026-10-19 [refs 3, 28, 29] · capture: browser_fetch (ref 3) / web_fetch (refs 28, 29) · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · achievement: follow_me · achievement-hidden: yes · trigger_type: discovery_ `[Contradicted across sources -- see notes]`
+- Set up an Educational Tour (six sources agree as of 2026-12-08; only the earlier Destructoid wording differed).
+  _source: P1 result 2026-10-19 [refs 3, 28, 29]; doctor result 2026-12-08 [allthings.how, SteamDB, Steam Community achievements page, Exophase, Epic Games Store, VGTimes] · capture: browser_fetch (ref 3) / web_fetch (refs 28, 29 and the 2026-12-08 sources) · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · achievement: follow_me · achievement-hidden: yes · trigger_type: discovery_ `[Confirmed: 6 sources, 1 language]`
