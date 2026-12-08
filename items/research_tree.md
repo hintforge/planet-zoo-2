@@ -1,13 +1,19 @@
 # Planet Zoo 2 -- Research tree (topics, levels, unlocks, prerequisites)
 
 **status:** research-integrated
-**last_reconciled:** 2026-10-19
+**last_reconciled:** 2026-12-08
 **research_run:** doctor Branch C 2026-10-19
 
 Built for an interactive research-planner tool. The overview of the four trees and of conservation projects is in `upgrades.md`; this file holds the topic-level data. Every claim carries its own `_source:` line. Spoiler layout: tree structure and the topic lists are tier 0; rows that name a chapter 1-3 reserve are tier 1; rows that name a chapter 4 reserve are in the last table at tier 2.
 
 **Coverage (located vs total, 217 topics in 4 trees).** Topic names: Disease 52 of 52, Enrichment 22 of 22, Education 7 of 7, Species 100 of 136 read on the index (page 1 of 2; the other 36 names are on page 2, not read; the species topics are one per species, so the species list in `../animals/accreditation.md` is the candidate list). That is 181 of 217 names read directly. Level counts: known for all 217 (Species 3 to 6 levels with a distribution for all 136, Disease 3, Enrichment 1, Education 1). Level-by-level unlock text read on the topic's own page for 22 of 217 topics: 20 species, 1 disease (Amoebiasis; the level effect is stated once for all 52), 1 enrichment topic (Aquatic Toy Enrichments); 0 of 7 education topics. Prerequisite (research gate) data: read on the 20 species pages; for the other 116 species only the count (58 gated) and, for the Great Rift Valley, the 19 names.
 _source: doctor Branch C 2026-10-19 [https://wikily.gg/planet-zoo-2/research (217 topics); .../research/species; .../research/disease; .../research/enrichment; .../research/education (all under https://wikily.gg/planet-zoo-2/)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`
+
+Update after Update 1.0.13 (doctor research 2026-12-08): Wikily now states 218 research topics (137 species, 52 disease, 22 enrichment, 7 education), the extra species topic being the new Cheetah; the 217 and 136 above are the launch counts. It states 425 thriving requirements in total, and the 58 gated species still hold. Of the Cheetah's six levels, thriving requirements are in `../animals/species_requirements.md`.
+_source: doctor result 2026-12-08 [Wikily research page, fetched 2026-12-08] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`
+
+The Observation Network gates by reserve (puzzle-tier 2, names later reserves), counted by Wikily on 2026-12-08: Great Rift Valley Reserve 19 species, Sumatra Reserve 15, Tanzania Reserve 10, Scottish Highlands 7, Sweden Reserve 5, Poland Reserve 2 (19 + 15 + 10 + 7 + 5 + 2 = 58). Wikily also prints "+12" for the first reserve, "+8" for Sumatra and "+3" for Tanzania; the page text does not say what those extra figures count, so they are not used.
+_source: doctor result 2026-12-08 [Wikily research page, fetched 2026-12-08] · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Single source -- verify · class:community-wiki]`
 
 ## How the trees work
 
@@ -166,7 +172,7 @@ For a Hintforge reader or builder session transcribing screenshots. The player o
 
 ## Contradictions and gaps
 
-- **Release-group counts do not agree inside Wikily.** The species research page says 109 species have release groups by research and 27 without research (109 + 27 = 136), but the release-group index lists 104 releasable species, and the American Bullfrog's research page unlocks "release groups and release to the wild" at Level 3 although the Bullfrog is not on the 104-species index page read. So the "no group listed" entries in `../animals/accreditation.md` may be missing release groups the research pages promise. Unresolved.
+- **Release-group counts do not agree inside Wikily.** The species research page says 109 species have release groups by research and 27 without research (109 + 27 = 136), but the release-group index lists 104 releasable species, and the American Bullfrog's research page unlocks "release groups and release to the wild" at Level 3 although the Bullfrog is not on the 104-species index page read. So the "no group listed" entries in `../animals/accreditation.md` may be missing release groups the research pages promise. Unresolved. The 2026-12-08 doctor research read the same Wikily pages again: the release-group page now lists 105 species (the Cheetah is the +1 over 104), and the "27" is most likely its Mixed Group count (Solitary Male 47, Maternal Family Group 28), not a count of species without a group (model analysis, 2026-12-08); the 109 figure was not found on any page read.
 _source: doctor Branch C 2026-10-19 [https://wikily.gg/planet-zoo-2/research/species; https://wikily.gg/planet-zoo-2/release-groups; https://wikily.gg/planet-zoo-2/research/american-bullfrog] · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Contradicted across sources -- see notes]`
 - **Gate versus level count.** 58 species are gated but only 52 species have 6 levels; every 6-level page read has its gate before Level 4. Where the gate sits for gated species with other level counts was not read.
 _source: doctor Branch C 2026-10-19 [https://wikily.gg/planet-zoo-2/research/species and the species pages read] · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Hypothesis -- unverified]`

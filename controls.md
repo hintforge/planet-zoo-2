@@ -1,7 +1,7 @@
 # Planet Zoo 2 -- Controls
 
 **status:** research-integrated
-**last_reconciled:** 2026-10-19
+**last_reconciled:** 2026-12-08
 **research_run:** P1 2026-10-19
 
 Platform: PC / Steam (keyboard and mouse). Build-tool-heavy management sim.
@@ -25,7 +25,9 @@ _source: P1 result 2026-10-19 [ref 33 (magicgameworld.com/?p=148348, 14 Oct 2026
 ## Rebinding and patch changes
 - Rebinding exists: Update 1.0.4 fixed custom keybindings resetting and **added a customizable keybinding for Scale**; default angle snap reduced to 1 degree from 15; fixed the barrier hotkey after using the nature brush [ref 27].
   _source: P1 result 2026-10-19 [ref 27 (insider-gaming.com, Update 1.0.4 notes)] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:editorial-en]`
-- Commonly recommended remaps and accessibility rebinds: **no source found** (gap).
+- Update 1.0.10 (9 Nov 2026) added rebinding for the First Person and Buggy controls and PC on-screen keyboard support; Update 1.0.13 made gamepad focus default to "Saves in this location" in the save menu (`settings.md`). The 2026-12-08 research re-read the same keybinding source (magicgameworld.com, 14 Oct 2026) and found nothing newer.
+  _source: doctor result 2026-12-08 [official Update 1.0.10 and 1.0.13 notes; magicgameworld.com controls guide] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:official-pr]`
+- Commonly recommended remaps and accessibility rebinds: **no source found** (gap; re-checked 2026-12-08, still none).
   _source: P1 result 2026-10-19 [absence statement; no read source covers it] · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
 
 ## Gamepad

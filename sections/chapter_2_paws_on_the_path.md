@@ -87,6 +87,10 @@ _source: P2 result 2026-10-19 [Whisper of the House chapter 2, P2 ref 28 (first 
   _source: P2 result 2026-10-19 [dtgre.com Moon Jelly objective fix page, P2 ref 38]; official Update 1.0.5 notes, planetzoogame.com, read 2026-12-08 · capture: web_fetch / browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`
 - Hiring: not allowed at the start; later in Bronze vets only; a keeper cannot be hired until Silver.
   _source: P2 result 2026-10-19 [Wikily P2 ref 4; Whisper of the House chapter 2, P2 ref 28 (first part read)] · capture: browser_fetch (P2 ref 4) / web_fetch (P2 ref 28) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
+- Aquarium temperature since Update 1.0.6 (the 28 C above is the pre-1.0.6 reading): heaters and coolers no longer set an aquarium's temperature, so the 28 C is set on the aquarium's Environment tab (click its staff entrance; it needs power), and the power-and-filter gate still applies. Whether 28 C is still the objective's value after 1.0.6 is not confirmed: no source dated after the patch states it.
+  _source: doctor result 2026-12-08 [Whisper of the House chapter 2 (updated 15 Oct 2026, before 1.0.6) for 28 C; Playnews article of 4 Nov 2026 [translated from: fr] for the Environment tab; official Update 1.0.6 notes] · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]` (the Environment-tab reading is model analysis, 2026-12-08, over the 1.0.6 notes and the Playnews article)
+- Later medals (Whisper of the House, 15 Oct 2026, before 1.0.6): 6 different Aquatic Habitat species and at least 10 of one reef shark species. The Silver and Gold lists are otherwise still not captured (Wikily renders only the Bronze tab as text).
+  _source: doctor result 2026-12-08 [Whisper of the House chapter 2, updated 15 Oct 2026] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`
 
 **South East Wales**
 - Inspections are ON from the start (every 4 seasons; every 2 at Silver, back to 4 after Gold); staff hiring not allowed at the start, allowed later in Bronze; animal escapes appear at Silver.
@@ -103,6 +107,8 @@ _source: P2 result 2026-10-19 [Whisper of the House chapter 2, P2 ref 28 (first 
   _source: P2 result 2026-10-19 [Whisper of the House chapter 2, P2 ref 28; Wikily P2 ref 6] · capture: web_fetch (P2 ref 28) / browser_fetch (P2 ref 6) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
 
 **Scottish Highlands**
+- Crash fix (Update 1.0.10, 9 Nov 2026): a rare crash in this level (the notes call it the "Scotland reserve career scenario") was fixed.
+  _source: doctor result 2026-12-08 [official Update 1.0.10 notes] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:official-pr]`
 - Softlock fix (Update 1.0.8, 29 Oct 2026): the Blueprint toggle could stay off and stop research equipment being placed here; fixed. If research equipment will not place on an older save, check the Blueprint toggle.
   _source: official Update 1.0.8 notes, planetzoogame.com, read 2026-12-08 (https://www.planetzoogame.com/en-US/2/updates/1-0-8) · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:official-pr]`
 - Warning: a release can stay blocked even after an ecosystem shows Established, because Short Grass can fall below its requirement and re-invalidate it [P2 ref 28].

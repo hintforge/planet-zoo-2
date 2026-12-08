@@ -2,14 +2,14 @@
 
 **status:** research-integrated
 **last_reconciled:** 2026-12-08
-**research_run:** P1 2026-10-19
+**research_run:** P1 2026-10-19; doctor 2026-12-08
 
 **Role split (zipper 2026-10-19, accepted as design):** this file owns the species list by class and the base-versus-Deluxe split; `accreditation.md` owns which Accreditation tier adds each species (it repeats the species names as its row keys).
 
 Per-species needs (land, temperature, barrier grade, group size, diet) were NOT captured for any species. Every claim carries its own `_source:` line.
 
 ## Roster count
-136 species at launch including 6 Deluxe-only, so **130 base-game species** [refs 1, 35].
+136 species at launch including 6 Deluxe-only, so **130 base-game species** at launch [refs 1, 35]; 137 and 131 since the Cheetah (see "Missing species" below).
 _source: P1 result 2026-10-19 [ref 1 (wikily.gg/planet-zoo-2); ref 35 (xboxygen.com review)] · capture: browser_fetch (ref 1) / web_fetch (ref 35) · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Corroborated: 2 sources, 2 languages -- below 5-source floor]`
 
 Wikily housing counts (a species can fall in more than one): habitat 57, aquarium 37, aviary 12, exhibit 46 [ref 1]. An earlier search excerpt of the same page showed 130 / 54 / 34 / 12 / 45, so the counts were edited after launch; 136 is the figure shown when the page was read.
@@ -44,8 +44,8 @@ The Russian review mentions "bichirs" and "American manatees" among shown aquari
 _source: P1 result 2026-10-19 [ref 36 (securitylab.ru blog review); ref 26 (thegameswiki.com animals-and-welfare)] · capture: web_fetch (ref 36) / browser_fetch (ref 26) · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Hypothesis -- unverified]`
 
 ## Missing species (common-assumption check)
-The Cheetah, one of the first-game animals the early review below counts as absent, was added as a free new animal by Free Update 1 (Update 1.0.13, 2 Dec 2026). The 130 / 136 species counts in this file are the launch roster and were not recounted; the Cheetah's Accreditation tier, edition, habitat needs and release details are not yet researched.
-_source: official Update 1.0.13 notes, planetzoogame.com, 2026-12-02, read 2026-12-08 (https://www.planetzoogame.com/en-US/2/updates/1-0-13) · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:official-pr]`
+The Cheetah, one of the first-game animals the early review below counts as absent, was added as a free base-game animal by Free Update 1 (Update 1.0.13, 2 Dec 2026). The roster is now 137 species: Wikily reports "Base game 131, Deluxe Edition 6", the Cheetah being the +1 over the launch 130 + 6. The group lists and the 130 / 136 counts in this file are the launch roster and were not recounted. The Cheetah's tier, habitat needs, diet and release details are in `species_requirements.md` and `accreditation.md`.
+_source: official Update 1.0.13 notes, planetzoogame.com, 2026-12-02, read 2026-12-08 (https://www.planetzoogame.com/en-US/2/updates/1-0-13); doctor result 2026-12-08 [Wikily animals page, 8 Dec 2026; Wikily Cheetah page; planetzoo2animals.com accreditation page (137 species)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Corroborated: 3 sources, 1 language -- below 5-source floor]`
 
 An early review counted 30+ familiar land animals from the first game absent from the base roster, including cheetah, okapi, bonobo and American bison [ref 36, translated from: Russian].
 _source: P1 result 2026-10-19 [ref 36 (securitylab.ru blog review)] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:editorial-non-en]`

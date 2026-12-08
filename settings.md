@@ -29,8 +29,16 @@ _source: P1 result 2026-10-19 [ref 36 (securitylab.ru blog review); ref 10 (wiki
 - Phobia Settings that hide images of insects, snakes and spiders, and editable colour-vision-deficiency (CVD) colour sets for heatmaps (1.0.13); phobia settings no longer need a restart (1.0.14, which fixes the earlier restart note). PC heatmaps are chosen from a drop-down list (1.0.13).
   _source: official Update 1.0.13 and 1.0.14 notes, planetzoogame.com, read 2026-12-08 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:official-pr]`
 
+## Menus and accessibility found 2026-12-08 (tab names still unverified)
+- Settings categories named in patch notes: Accessibility, Controller (gamepad), Audio, Graphics, Keyboard and Mouse. The exact tab list and order were not found, so the headings above stay topical.
+  _source: doctor result 2026-12-08 [official Update 1.0.5 to 1.0.13 notes; allthings.how; Wikily game-modes page] · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:editorial-en]`
+- Accessibility: Frontier's help page is said (by a web-search summary of it; the fetched help page text shows no accessibility section) to list UI scaling, a Colour Vision Deficiency mode, audio sliders (ambience, animals, human sounds), phobia image replacement and font scale up to 100%. Update 1.0.13 added editable CVD colour sets for heatmaps and Update 1.0.10 added PC on-screen keyboard support and rebinding of the First Person and Buggy controls. Subtitle options were not found.
+  _source: doctor result 2026-12-08 [official help page via a search summary; official Update 1.0.10 and 1.0.13 notes] · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:official-pr]` (the help-page list is `[Hypothesis -- unverified]`)
+- Planet Hub: the globe or world icon at the left of the taskbar (inside a zoo it reads "Return to Hub"); tabs Zoos, Wildlife Reserves and a leaf-icon Conservation Projects tab; the Accreditation panel is inside the Hub. Pause and cancel is Escape on PC. The save menu separates "Saves in this location" from other saves.
+  _source: doctor result 2026-12-08 [Wikily game-modes page; allthings.how Conservation Credits guide; planetzoo2animals.com; official Update 1.0.8 and 1.0.13 notes] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Corroborated: 4 sources, 1 language -- below 5-source floor]`
+
 ## Not found
-Colourblind mode (the CVD heatmap colour sets above are the only colour-vision option the notes name), UI scale, subtitle behaviour (gap).
+Subtitle options and the exact Settings tab names (gap). Colourblind mode: the CVD heatmap colour sets are the only colour-vision option the patch notes name; a CVD mode is claimed only by an unverified summary of the help page (see above). UI scale: same claim, unverified.
 _source: P1 result 2026-10-19 [absence statement; no read source covers it] · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
 
 ## PC requirements [ref 36]

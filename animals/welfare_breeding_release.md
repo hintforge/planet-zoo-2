@@ -1,7 +1,7 @@
 # Planet Zoo 2 -- Welfare, breeding and release
 
 **status:** research-integrated
-**last_reconciled:** 2026-10-19
+**last_reconciled:** 2026-12-08
 **research_run:** P1 2026-10-19
 
 All modes unless noted. Every claim carries its own `_source:` line.
@@ -46,6 +46,8 @@ All modes unless noted. Every claim carries its own `_source:` line.
   _source: P1 result 2026-10-19 [refs 10, 14, 16, 23, 24 (wikily.gg/planet-zoo-2/career per-level pages)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`
 - **Contradiction:** TheGamesWiki says only species with a suitable Wildlife Reserve can be released [ref 26]; Prima says every animal can be released, but only reserve species can be followed afterwards [ref 32]; Wikily distinguishes release groups (to reserves) from "quick releasing" [ref 8]. Working reading: release groups need a reserve; quick release works for any animal.
   _source: P1 result 2026-10-19 [ref 26 (thegameswiki.com animals-and-welfare); ref 32 (primagames.com, 13 Oct 2026); ref 8 (wikily.gg/planet-zoo-2/conservation-projects)] · capture: browser_fetch (refs 26, 8) / web_fetch (ref 32) · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Contradicted across sources -- see notes]`
+- Update from the 2026-12-08 research: both routes exist. Quick Release applies to any eligible animal not bought with cash and is available for every animal, including species that cannot live in a Wildlife Reserve; it pays a fixed number of Conservation Credits and removes the animal for good. A Release Group into a reserve needs a suitable reserve, research and a qualifying group. Animals bought with cash cannot be released to the wild (reserve) but their offspring can. Wikily words the three exits as "Quick Trade (for cash), Quick Release (for CC) or Rehome (for a fee)". The working reading above stands; the "Contradiction" is two different actions.
+  _source: doctor result 2026-12-08 [allthings.how Conservation Credits guide; Wikily animals page; Wikily game-modes page] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Corroborated: 2 sources, 1 language -- below 5-source floor]`
 - Releasable species per reserve: `reserve_releases.md`.
 
 > **Cross-system dependency** -- see `../dependencies.md` DEP-010.
