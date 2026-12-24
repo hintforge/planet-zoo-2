@@ -19,11 +19,11 @@ Nothing is volunteered until you raise a dial. There are no enemies. Later Caree
 ## What's inside
 
 - Welfare, breeding, release, conservation, economy, staff, guests, research, controls and settings.
-- All 137 species and their Accreditation tiers (launch values, plus the Cheetah), 18 Career levels across 4 chapters with medal objectives, six Wildlife Reserves with 32 ecosystems, and all 39 achievements.
+- All 137 species with their care needs (barrier, space, climate, food, items, groups, breeding, research, release) and Accreditation tiers, 18 Career levels across 4 chapters with Bronze, Silver and Gold objectives, six Wildlife Reserves with 32 ecosystems, and all 39 achievements.
 
 ## Coverage gaps
 
-Released 13 October 2026, the game is still being documented; the guide is current to Update 1.0.14 (December 2026). Update 1.0.6 moved some species between tiers and the full new list is not documented yet. Facts cite sources, usually one or two, and confidence. Missing information says "not documented yet". Give your agent screenshots of the named screens to fill gaps.
+Released 13 October 2026, the game is still being documented; the guide is current to Update 1.0.14 (December 2026). Update 1.0.6 moved some species between tiers; two sources disagree on which, and the interactive accreditation page still shows the launch tiers. Facts cite sources, usually one or two, and confidence. Missing information says "not documented yet". Give your agent screenshots of the named screens to fill gaps.
 
 ## Accreditation tree
 
