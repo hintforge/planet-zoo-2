@@ -1,7 +1,7 @@
 # Planet Zoo 2 -- Career chapter 3: Claws and Effect
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-08
+**last_reconciled:** 2026-12-24
 **research_run:** P1 2026-10-19
 **mode:** Career. Levels: Sumatra Reserve (c3_sum), Java (c3_java), Rural France (c3_fra), Mountain Forests (c3_mtf), Sweden Reserve (c3_swe). Unlock edges: `career_progression.md`.
 
@@ -60,6 +60,31 @@ _source: P1 result 2026-10-19 [ref 20 (wikily.gg/planet-zoo-2/career/sweden-rese
 - Story (opt-in): William has been investigating Envalza's other projects and found "important information"; Sweden is an abandoned, unsanctioned logging camp.
   _source: P1 result 2026-10-19 [ref 20 (wikily.gg/planet-zoo-2/career/sweden-reserve)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 3 · category: lore · spoiler: story_ `[Single source -- verify · class:community-wiki]`
 
+## Silver and Gold objectives
+
+Read from the Silver and Gold tabs of Wikily's level pages on 2026-12-24, in the page's own wording and order. The words in italics are the game's own goal headings; a bracket after an objective is the page's "also needed" condition or marks a Release Group.
+
+- **Sumatra Reserve (Mine Your Business), Silver:** before these start: Have at least Bronze in Java; Have at least Bronze in Rural France; Have at least Bronze in Mountain Forests. Then: *Release Animals into the Wildlife Reserve:* 1 Malayan Tapir Maternal Family Group (release group); Siamang Any × 1 (release group); Sun Bear Any × 1 (release group); Release 8 Release Groups into the Wildlife Reserve. *Build Research Infrastructure:* Place 6 Camera Traps to increase Research Rating.
+  _source: Wikily level page, https://wikily.gg/planet-zoo-2/career/sumatra-reserve (Silver tab), read 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
+- **Sumatra Reserve (Mine Your Business), Gold:** *Release Animals into the Wildlife Reserve:* Binturong Any × 1 (release group); Sumatran Tiger Any × 1 (release group); Sumatran Orangutan Any × 1 (release group); Great Hornbill Any × 1 (release group); Release 14 Release Groups into the Wildlife Reserve. *Improve the Wildlife Reserve:* Have a Biodiversity Rating of 5 stars.
+  _source: Wikily level page, https://wikily.gg/planet-zoo-2/career/sumatra-reserve (Gold tab), read 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
+- **Java (Creature Comforts), Silver:** *Create and finalise Release Groups for resident animals:* Any Maternal Family Group × 1; Any Breeding Partners × 1; Any Mixed Group × 1. *Adopt and place the gifted animals:* Binturong × 1; Asian Small-Clawed Otters × 2; Humphead Wrasse × 1; Sumatran Tigers × 2; Have no more than 4 Habitats. *Improve Animal Welfare:* Have at least 2 Thriving Sumatran Tigers; Have at least 1 Thriving Binturong; Increase Humphead Wrasse Average Animal Welfare to 100%; Increase Asian Small-Clawed Otter Average Animal Welfare to 100%; Have at least 6 different Habitat species in the Zoo. *Improve the Zoo:* Place 1: Hat's Fantastic; Earn a Souvenir Profit of $5,000 over 1 seasons; Achieve an overall Zoo Reputation of 4 stars.
+  _source: Wikily level page, https://wikily.gg/planet-zoo-2/career/java (Silver tab), read 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
+- **Java (Creature Comforts), Gold:** *Create and finalise Release Groups for resident animals:* Any Male Bachelor Herd × 1; Any Breeding Partners × 1; Asian Small-Clawed Otter Family Group × 1 (release group). *Adopt and place the gifted animals:* Sumatran Orangutan × 1; Great Hornbill × 1; Have no more than 4 Habitats. *Improve Animal Welfare:* Have at least 1 Thriving Sumatran Orangutan; Have at least 1 Thriving Great Hornbill; Have at least 8 different Habitat species in the Zoo; Earn a Shop Profit of $10,000 over 1 seasons; Increase Guest Average Happiness Need to 80%; Achieve an overall Zoo Reputation of 4.5 stars.
+  _source: Wikily level page, https://wikily.gg/planet-zoo-2/career/java (Gold tab), read 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
+- **Rural France (Trot To Go), Silver:** Place and configure 1 Education Board about Sunda Pangolin; Place and configure 1 Education Board about Long-Tailed Parakeet. *Improve Sumatran Wildlife Education:* Place and configure 1 Education Board about Malayan Tapir. *Marketing Campaign:* Start a Binturong Marketing Campaign; Spend $240 on Marketing in a single season. *Expand the Zoo:* Have at least 9 different Habitat species in the Zoo; Earn a Donation Income of $30,000 over 1 season.
+  _source: Wikily level page, https://wikily.gg/planet-zoo-2/career/rural-france (Silver tab), read 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
+- **Rural France (Trot To Go), Gold:** *Improve Animal Welfare:* Have at least 9 different Thriving species. *Improve Guest Education:* Increase Guest Education to 4 stars. *Improve the Zoo:* Achieve an overall Zoo Reputation of 4.5 stars.
+  _source: Wikily level page, https://wikily.gg/planet-zoo-2/career/rural-france (Gold tab), read 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
+- **Mountain Forests (Parakeet Paradise), Silver:** *Place the Gifted Rescue Animals:* Red Panda × 1. *Adopt and place the gifted animals:* Increase Red Panda Average Animal Welfare to 100%. *Place the Gifted Rescue Animals:* Great Hornbill × 1. *Adopt and place the gifted animals:* Increase Great Hornbill Average Animal Welfare to 100%. *Expand the Zoo:* Have at least 12 different Habitat species in the Zoo; Research Giant Panda to Level 3.
+  _source: Wikily level page, https://wikily.gg/planet-zoo-2/career/mountain-forests (Silver tab), read 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
+- **Mountain Forests (Parakeet Paradise), Gold:** *Adopt and place the gifted animals:* Sumatran Orangutan × 1; Increase Sumatran Orangutan Average Animal Welfare to 100%. *Expand the Zoo:* Research Red Panda to Level 3; Breed 1 new Giant Panda; Have at least 3 different Thriving species; Achieve an overall Zoo Reputation of 4.5 stars.
+  _source: Wikily level page, https://wikily.gg/planet-zoo-2/career/mountain-forests (Gold tab), read 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
+- **Sweden Reserve (Howls It Going?), Silver:** *Release Animals into the Wildlife Reserve:* Release Groups × 7. *Improve the Wildlife Reserve:* Have a Biodiversity Rating of 4 stars.
+  _source: Wikily level page, https://wikily.gg/planet-zoo-2/career/sweden-reserve (Silver tab), read 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
+- **Sweden Reserve (Howls It Going?), Gold:** *Release Animals into the Wildlife Reserve:* Eurasian Brown Bear × 1 (release group); Release Groups × 10. *Improve the Wildlife Reserve:* Have a Biodiversity Rating of 5 stars.
+  _source: Wikily level page, https://wikily.gg/planet-zoo-2/career/sweden-reserve (Gold tab), read 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
+
 ## Gate detail ("P2 ref N" numbers are in `../research_briefs/source_register.md`)
 P2's Bronze lists agree with the P1 lists above.
 _source: P2 result 2026-10-19 [Whisper of the House chapter 3, P2 ref 29; Wikily P2 refs 9-13] · capture: web_fetch (P2 ref 29) / browser_fetch (P2 refs 9-13) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`
@@ -78,7 +103,7 @@ _source: P2 result 2026-10-19 [Whisper of the House chapter 3, P2 ref 29; Wikily
   _source: P2 result 2026-10-19 [Wikily P2 refs 42 (French), 43 (Russian)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
 
 **Java**
-- Soft-lock risk: the 4-habitat cap means building another enclosure per arrival can make the objective unsatisfiable; free space by finalising release groups first. Silver/Gold not captured.
+- Soft-lock risk: the 4-habitat cap means building another enclosure per arrival can make the objective unsatisfiable; free space by finalising release groups first. Silver and Gold: see "Silver and Gold objectives" above.
   _source: P2 result 2026-10-19 [Whisper of the House chapter 3, P2 ref 29; Wikily P2 ref 10] · capture: web_fetch (P2 ref 29) / browser_fetch (P2 ref 10) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`
 
 > **Cross-system dependency** -- see `../dependencies.md` SEQ-005: a habitat-count cap can make an objective unsatisfiable if more enclosures are built.
@@ -90,7 +115,7 @@ _source: P2 result 2026-10-19 [Whisper of the House chapter 3, P2 ref 29; Wikily
 > **Cross-system dependency** -- see `../dependencies.md` DEP-015: a Career objective requires a conservation project completed in the Planet Hub.
 
 **Mountain Forests**
-- An aviary can read "No Habitat Selected" until the Staff Gate is connected to a path; some birds sit in Gifted Storage or at a Vet. Silver/Gold (Great Hornbill, Red Panda) not captured. Preferred group 2-12 parakeets per habitat; two aviaries of 10 work.
+- An aviary can read "No Habitat Selected" until the Staff Gate is connected to a path; some birds sit in Gifted Storage or at a Vet. Silver and Gold: see "Silver and Gold objectives" above. Preferred group 2-12 parakeets per habitat; two aviaries of 10 work.
   _source: P2 result 2026-10-19 [Whisper of the House chapter 3, P2 ref 29; Wikily P2 ref 12] · capture: web_fetch (P2 ref 29) / browser_fetch (P2 ref 12) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`
 
 > **Cross-system dependency** -- see `../dependencies.md` DEP-014: an aviary Staff Gate has to be connected to a (staff) path.
@@ -98,7 +123,7 @@ _source: P2 result 2026-10-19 [Whisper of the House chapter 3, P2 ref 29; Wikily
 > **Cross-system dependency** -- see `../dependencies.md` DEP-022.
 
 **Sweden Reserve**
-- 11 objectives, 4 Bronze rows captured; 7 not listed `[location inventory incomplete]`. Entry: Silver in Sumatra and 11 Bronze Career medals. Tip: release prey before the predator (Red Deer, Wild Boar, then Grey Wolf).
+- 11 objectives: 6 Bronze (enter the Research Vehicle; 4 Research Photos of Envalza-branded equipment; release Red Deer, Wild Boar and Grey Wolf; Biodiversity Rating 2.5 stars), 2 Silver and 3 Gold (listed above; page re-read 2026-12-24). Entry: Silver in Sumatra and 11 Bronze Career medals. Tip: release prey before the predator (Red Deer, Wild Boar, then Grey Wolf).
   _source: P2 result 2026-10-19 [Wikily P2 ref 13; Whisper of the House chapter 3, P2 ref 29] · capture: browser_fetch (P2 ref 13) / web_fetch (P2 ref 29) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`
 
 > **Cross-system dependency** -- see `../dependencies.md` DEP-027: a predator's release group waits for the prey roles to be filled by earlier releases.

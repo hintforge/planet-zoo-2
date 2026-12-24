@@ -1,7 +1,7 @@
 # Planet Zoo 2 -- Career chapter 1: Wild At Heart
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-08
+**last_reconciled:** 2026-12-24
 **research_run:** P1 2026-10-19
 **mode:** Career. Levels: Great Rift Valley Reserve (c1_grv), East Africa (c1_eaf). Unlock edges: `career_progression.md`.
 
@@ -52,6 +52,19 @@ _source: P1 result 2026-10-19 [ref 10 (wikily.gg/planet-zoo-2/career/east-africa
 - Step order differs between sources: FinalBoss lists giraffe-area and lion-area inspections as steps 1-2, Wikily lists "Locate the Warthog Habitat" first [refs 10, 31] (likely different phrasing of the same intro camera steps).
   _source: P1 result 2026-10-19 [ref 10 (wikily.gg/planet-zoo-2/career/east-africa); ref 31 (finalboss.io chapter 1 walkthrough)] · capture: browser_fetch (ref 10) / web_fetch (ref 31) · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Contradicted across sources -- see notes]`
 
+## Silver and Gold objectives
+
+Read from the Silver and Gold tabs of Wikily's level pages on 2026-12-24, in the page's own wording and order. The words in italics are the game's own goal headings; a bracket after an objective is the page's "also needed" condition or marks a Release Group.
+
+- **Great Rift Valley Reserve (Earning Your Stripes), Silver:** before these start: Have at least 2 Career medals; Travel to East Africa via the Hub to continue. Then: Select the Dense Forest Ecosystem. *Remove the Invasive Plants from the Ecosystem:* Remove Invasive Bramble Bushes; Improve the Dense Forest Ecosystem until Established × 1; Release the Masai Giraffes into the Wildlife Reserve × 1; Travel to Nordic Fjords via the Hub to continue (Have at least 5 Career medals).
+  _source: Wikily level page, https://wikily.gg/planet-zoo-2/career/great-rift-valley-reserve (Silver tab), read 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
+- **Great Rift Valley Reserve (Earning Your Stripes), Gold:** before these start: Have at least 5 Career medals. Then: Release 1 Shoebill Release Group into the Wildlife Reserve; Have a Biodiversity Rating of 5 stars.
+  _source: Wikily level page, https://wikily.gg/planet-zoo-2/career/great-rift-valley-reserve (Gold tab), read 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
+- **East Africa (Spreading Your Wings), Silver:** before these start: Have at least 5 Career medals; Travel back to the Great Rift Valley Reserve via the Hub to continue. Then: *Expand the Zoo:* Have at least 8 different Terrestrial Habitat species in the Zoo (Increase Welfare to 80%). *Improve the Zoo:* Have at least 1,300 guests in the Zoo; Achieve an overall Zoo Reputation of 3.5 stars. *Release Animals into the Wildlife Reserve:* Create 1 Shoebill Release Group. *Support a Conservation Project:* Complete the Aardvark Reintroduction Conservation Project. Given during these objectives: Research unlocked: Shoebill, level 1; Research unlocked: Shoebill, level 2; Research unlocked: Shoebill, level 3; Research unlocked: Aardvark, level 1; Research unlocked: Aardvark, level 2; Research unlocked: Aardvark, level 3.
+  _source: Wikily level page, https://wikily.gg/planet-zoo-2/career/east-africa (Silver tab), read 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
+- **East Africa (Spreading Your Wings), Gold:** *Expand the Zoo:* Have at least 12 different Terrestrial Habitat species in the Zoo; Have at least 3 Avian Habitat species in the Zoo; Increase the Average Animal Welfare to 80%. *Release Animals into the Wildlife Reserve:* Create 5 Release Groups. *Improve the Zoo:* Research Shoebill to Level 4; Breed 10 new Habitat animals of different species; Achieve an overall Zoo Reputation of 5 stars.
+  _source: Wikily level page, https://wikily.gg/planet-zoo-2/career/east-africa (Gold tab), read 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
+
 ## Gate detail ("P2 ref N" numbers are in `../research_briefs/source_register.md`)
 P2's Bronze lists for both levels agree with the P1 lists above (a second independent guide, Whisper of the House, plus a fan wiki, P2 ref 25).
 _source: P2 result 2026-10-19 [Whisper of the House chapter 1, P2 ref 27; Wikily P2 refs 2, 3; planetzoo-2.wiki P2 ref 25] · capture: web_fetch (P2 refs 27, 25) / browser_fetch (P2 refs 2, 3) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`
@@ -59,7 +72,7 @@ _source: P2 result 2026-10-19 [Whisper of the House chapter 1, P2 ref 27; Wikily
 **Great Rift Valley Reserve**
 - Entry: available from the start of a new Career. Silver gates (after returning from East Africa): remove the marked invasive Bramble Bushes and bring the Dense Forest Ecosystem to Established; release the prepared Masai Giraffe group into the reserve; the Biodiversity Rating (ecosystem + research) is introduced.
   _source: P2 result 2026-10-19 [Whisper of the House chapter 1, P2 ref 27; Wikily P2 ref 2] · capture: web_fetch (P2 ref 27) / browser_fetch (P2 ref 2) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`
-- Gold: further wildlife reintroduction and a higher reserve rating; no list printed. Gold objective list not captured.
+- Gold: further wildlife reintroduction and a higher reserve rating; no list printed there; the objectives are in "Silver and Gold objectives" above.
   _source: P2 result 2026-10-19 [Whisper of the House chapter 1, P2 ref 27] · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Hypothesis -- unverified]` `[location inventory incomplete]`
 - Exit: Bronze -> East Africa; Silver -> Nordic Fjords (with Tier 2). The hippo photo is marked optional (one required).
   _source: P2 result 2026-10-19 [Whisper of the House chapter 1, P2 ref 27; Wikily P2 ref 2] · capture: web_fetch (P2 ref 27) / browser_fetch (P2 ref 2) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`

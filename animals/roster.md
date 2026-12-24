@@ -1,12 +1,12 @@
 # Planet Zoo 2 -- Species roster
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-08
+**last_reconciled:** 2026-12-24
 **research_run:** P1 2026-10-19; doctor 2026-12-08
 
 **Role split (zipper 2026-10-19, accepted as design):** this file owns the species list by class and the base-versus-Deluxe split; `accreditation.md` owns which Accreditation tier adds each species (it repeats the species names as its row keys).
 
-Per-species needs (land, temperature, barrier grade, group size, diet) were NOT captured for any species. Every claim carries its own `_source:` line.
+Per-species needs (land, temperature, barrier grade, group size, diet) are in the `species_care_*.md` files. Every claim carries its own `_source:` line.
 
 ## Roster count
 136 species at launch including 6 Deluxe-only, so **130 base-game species** at launch [refs 1, 35]; 137 and 131 since the Cheetah (see "Missing species" below).

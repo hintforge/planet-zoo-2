@@ -1,15 +1,37 @@
-# Planet Zoo 2 -- Species requirements (the pages read so far)
+# Planet Zoo 2 -- Species requirements: where to look, social groups, three species in full
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-08
+**last_reconciled:** 2026-12-24
 **research_run:** doctor 2026-12-08
 
-Per-species care data read from Wikily's species pages on 2026-12-08 (after Update 1.0.14): the Cheetah (the animal added by Free Update 1) and two other species, each in its own section below. These are 3 of 137 species; the other 134 pages follow the same layout at https://wikily.gg/planet-zoo-2/animals/<slug> and were not read `[location inventory incomplete]`. Every species page carries: barrier grade and height, land, water, deep-water and shelter area, temperature, plant cover, terrain bands, thriving relationships, research levels 1 to 6 (thriving requirements 1 to 5 and the fertility bonuses) and release groups, plus the Career and Franchise tier. Wikily states 137 species-research topics and 425 thriving requirements in total.
-_source: doctor result 2026-12-08 [Wikily research and animals pages] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`
+All 137 species pages on Wikily were read on 2026-12-24 (after Update 1.0.14). Look a species up by name:
+
+| You want | File |
+|---|---|
+| barrier, space, climate, ground, food, items, group, breeding, research and unlock tier of a habitat or aviary animal (70 species) | `species_care_land.md` |
+| the same for an aquarium animal, plus tank mates (37 species) | `species_care_aquatic.md` |
+| case type, climate, colony, breeding, research and tier of an exhibit animal (30 species) | `species_care_exhibit.md` |
+| release groups, what the reserve must have, suitable reserves, the gated research level (105 species) | `species_release.md` |
+
+The three species below were read in full on 2026-12-08 and keep their longer entries.
+_source: Wikily species pages, https://wikily.gg/planet-zoo-2/animals (one page per species, all 137 read), read 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`
+
+## Social groups that count as a thriving requirement
+
+Four named groups. A species in the last column has a thriving requirement met by sharing its habitat with any one member of the group.
+
+| Group | Members | Species that need it |
+|---|---|---|
+| African Savannah | Black Wildebeest, Blue Wildebeest, Cape Buffalo, Common Ostrich, Common Warthog, Gemsbok, Masai Giraffe, Nyala, Plains Zebra, Reticulated Giraffe, Sable Antelope, Springbok, Thomson's Gazelle, White-Backed Vulture | all members except Common Ostrich and White-Backed Vulture |
+| Indo-Pacific Reef Shoals | Blue and Gold Fusilier, Bluespine Unicornfish, Clown Anemonefish, Golden Trevally, Indian Ocean Oriental Sweetlips, Indo-Pacific Sergeant, Longfin Batfish, Pacific Bluefin Tuna, Pacific Sardine, Palette Surgeonfish, Schooling Bannerfish, Threespot Damselfish, Yellow Tang | Blacktip Reef Shark, Hawksbill Turtle |
+| Large Indo-Pacific Reef animals | the Indo-Pacific Reef Shoals list, plus Blackspotted Puffer, Blacktip Reef Shark, Clown Triggerfish, Dolphinfish, Giant Grouper, Hawksbill Turtle, Humphead Wrasse, Indo-Pacific Leopard Shark, Javanese Cownose Ray, Ocellated Eagle Ray, Sailfin Snapper, Sand Tiger Shark | Humphead Wrasse, Indo-Pacific Leopard Shark, Javanese Cownose Ray, Ocellated Eagle Ray |
+| Global Pelagic Shoals | Pacific Bluefin Tuna | Dolphinfish |
+
+_source: Wikily species pages, https://wikily.gg/planet-zoo-2/animals (thriving relationships part), read 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`
 
 Each value is Wikily's own figure at the page date; none is corroborated by a second publication, and 1.0.10 and 1.0.13 changed habitat and thriving requirements without publishing the new numbers (see `../mechanics.md`).
 
-**Role split (zipper 2026-12-08, accepted as design):** this file owns per-species care data (habitat, diet, social and breeding, research levels and release requirements as printed on one species page) for the three species read whole. `../items/research_tree.md` owns the research trees and the gate counts, `reserve_ecosystems.md` owns the ecosystem side and the nine species read from it, and `accreditation.md` owns the tier of every species; the Cheetah's tier is stated here and in `accreditation.md` and agrees.
+**Role split (2026-12-24):** the `species_care_*.md` files and `species_release.md` own per-species care, tier and release data as printed on the species pages; `../items/research_tree.md` owns the research trees and the gate counts, `reserve_ecosystems.md` owns the ecosystem side, and `accreditation.md` owns the launch tier tables and the list of tier changes.
 
 ## Cheetah
 

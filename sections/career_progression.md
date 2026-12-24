@@ -1,7 +1,7 @@
 # Planet Zoo 2 -- Career progression (sites, unlock edges, Accreditation)
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-08
+**last_reconciled:** 2026-12-24
 **research_run:** P1 2026-10-19
 **mode:** Career (offline). Franchise and Sandbox rules are in `../mechanics.md`.
 
@@ -163,8 +163,8 @@ _source: P1 result 2026-10-19 · capture: browser_fetch · confidence: medium (H
 > **Cross-system dependency** -- see `../dependencies.md` SEQ-001: weekly conservation projects rotate; whether a missed one returns is unknown.
 
 ## Not captured
-Silver and Gold objective lists: captured by P2 only for chapter 4 (all six levels), Sumatra and part of Great Rift Valley; not captured for East Africa, Nordic Fjords, South East Wales, New England, Scottish Highlands, South Africa, Java, Rural France, Mountain Forests, Sweden Reserve, or Great Rift Valley Gold `[location inventory incomplete]`. Medal rewards beyond those listed as given during Bronze. (Resolved: finished levels can be revisited to earn higher medals; the chapter-4 level whose page was unreadable at P1 was read.)
-_source: P2 result 2026-10-19 [Wikily level pages P2 refs 2-19; Whisper of the House P2 refs 26-30; absence statement for the lists not captured] · capture: browser_fetch (Wikily) / web_fetch (Whisper) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[location inventory incomplete]`
+The Silver and Gold objectives of all 18 levels were read on 2026-12-24 and are in the four `chapter_*.md` files, section "Silver and Gold objectives"; with Bronze, the rows of every level add up to the objective total its page states (385 in all). Still missing: medal rewards beyond the research unlocks the pages print. Finished levels can be revisited to earn higher medals.
+_source: Wikily level pages, https://wikily.gg/planet-zoo-2/career (all 18, three medal tabs each), read 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
 
 ## More details ("P2 ref N" numbers are in `../research_briefs/source_register.md`)
 P2 corroborates the P1 unlock edges above with independent guides (Whisper of the House, planetzoo-2.wiki, Prima); every edge agrees.
@@ -197,13 +197,13 @@ _source: model analysis, ingestion 2026-10-19 [Wikily accreditation P2 ref 20; P
   _source: P2 result 2026-10-19 [Wikily level pages P2 refs 2-13] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
 - Chapter 4 inspections (late-game, puzzle-tier 2): Poland and Tanzania have inspections Off. (P2 refs 17, 19.)
   _source: P2 result 2026-10-19 [Wikily level pages P2 refs 17, 19] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Single source -- verify · class:community-wiki]`
-- Wikily's level pages print only the Bronze tab as text; the page objective totals sum to 385 (14+38+26+35+19+15+29+20+43+26+24+11+13+18+16+9+13+16); Silver and Gold lists come from Whisper of the House where printed.
+- The objective totals on Wikily's level pages (Bronze, Silver and Gold together) sum to 385 (14+38+26+35+19+15+29+20+43+26+24+11+13+18+16+9+13+16). The Silver and Gold tabs, first read on 2026-12-24, agree with the lists Whisper of the House prints.
   _source: P2 result 2026-10-19 [Wikily level pages P2 refs 2-19; Whisper of the House P2 refs 26-30] · capture: browser_fetch (Wikily) / web_fetch (Whisper) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
 
 ### Unlock conflicts
-- **South East Wales (C1):** the level page says "Bronze medal in Nordic Fjords"; Nordic Fjords' own objective list says "Travel to South East Wales via the Hub to continue - Have at least 5 Career medals"; guides say Nordic Bronze alone can leave the Hub on "Progress Blocked" until 5 Career medals. Medals counted so far (Bronze + Silver Great Rift Valley, Bronze East Africa, Bronze Nordic) are only 4 if each tier counts as a medal, so the counting rule is unresolved. This ingestion (P1 + P2) agrees with the 2-medal and 5-medal conditions P1 recorded. Re-checked 2026-12-08: Whisper of the House (15 Oct) still says the next destination "can require five Career medals" after Bronze here, while planetzoo2animals.com and Wikily tie Nordic Fjords itself to Accreditation Tier 2 (2 Bronze + 1 Silver, 3 medals); the two are not reconciled.
+- **South East Wales (C1):** the level page says "Bronze medal in Nordic Fjords"; Nordic Fjords' own objective list says "Travel to South East Wales via the Hub to continue - Have at least 5 Career medals"; guides say Nordic Bronze alone can leave the Hub on "Progress Blocked" until 5 Career medals. Medals counted so far (Bronze + Silver Great Rift Valley, Bronze East Africa, Bronze Nordic) are only 4 if each tier counts as a medal, so the counting rule is unresolved. This ingestion (P1 + P2) agrees with the 2-medal and 5-medal conditions P1 recorded. Re-checked 2026-12-08: Whisper of the House (15 Oct) still says the next destination "can require five Career medals" after Bronze here, while planetzoo2animals.com and Wikily tie Nordic Fjords itself to Accreditation Tier 2 (2 Bronze + 1 Silver, 3 medals); the two are not reconciled. Read 2026-12-24: Wikily lists the 5 medals and the trip to South East Wales twice, as the last Bronze objective of Nordic Fjords and again as what must be done before its Silver objectives start.
   _source: P2 result 2026-10-19 [Wikily P2 refs 4, 5; Whisper of the House P2 refs 26, 28]; doctor result 2026-12-08 [Whisper of the House chapter 2; planetzoo2animals.com accreditation page; Wikily East Africa page] · capture: browser_fetch (Wikily) / web_fetch (Whisper) · confidence: low · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Contradicted across sources -- see notes]`
-- **East Africa (C2):** Great Rift Valley's objective list says "Travel to East Africa via the Hub ... Have at least 2 Career medals", but East Africa's unlock rule is Bronze in Great Rift Valley (1 medal); the line is not on the East Africa page in English, Japanese or Brazilian Portuguese.
+- **East Africa (C2):** Great Rift Valley's objective list says "Travel to East Africa via the Hub ... Have at least 2 Career medals", but East Africa's unlock rule is Bronze in Great Rift Valley (1 medal); the 2 medals and the trip are also listed as what must be done before the Great Rift Valley Silver objectives start (read 2026-12-24); the line is not on the East Africa page in English, Japanese or Brazilian Portuguese.
   _source: P2 result 2026-10-19 [Wikily P2 refs 2, 3, 44, 45] · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Contradicted across sources -- see notes]`
 - **Maluku vs Tier 4 (late-game, puzzle-tier 2):** unchanged from P1 (both conditions probably apply). Re-checked 2026-12-08: Wikily's Maluku Islands page prints both lines together ("Requires Bronze medal in Sweden Reserve" and "Unlocks at Accreditation Tier 4"), and planetzoo2animals.com lists Maluku as the level that Tier 4 opens; whether the Bronze medal alone is enough is still not stated by any source.
   _source: P2 result 2026-10-19 [Wikily P2 refs 14, 20]; doctor result 2026-12-08 [Wikily Maluku Islands page; planetzoo2animals.com accreditation page] · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Contradicted across sources -- see notes]`
@@ -261,7 +261,7 @@ Moved to `../mechanics.md` ("Franchise accreditation gates").
 | 5 | Sumatra Reserve | 7 Bronze Career medals; Tier 3 (7 Bronze + 1 Silver) | any 7 Bronzes (chapters 1-2, hypothesis) | yes (Hub) | |
 | 6 | Java / Rural France / Mountain Forests | Bronze in Sumatra Reserve | Sumatra Reserve | yes | |
 | 7 | Sweden Reserve | Silver in Sumatra Reserve AND 11 Bronze | Sumatra Silver (6 Camera Traps, 8 Release Groups, Tapir/Siamang/Sun Bear releases) | yes | spoiler: story |
-| 11 | Great Rift Valley Gold | key: unknown (Gold list not captured) | key: unknown | key: unknown | gap |
+| 11 | Great Rift Valley Gold objectives | at least 5 Career medals | medals from the first levels | shown as a requirement before the Gold list | read 2026-12-24, see `chapter_1_wild_at_heart.md` |
 | 12 | Wildlife Reserve release group | the species' release requirements met (an Established ecosystem or, for some species, a Flourishing one; roles) | reserve ecosystem work | blocked groups show their missing requirement | |
 | 13 | Research-level objectives (e.g. Hawksbill Turtle level 4) | research levels | Hub research | n/a | pointer only; see `../items/upgrades.md` |
 
@@ -280,7 +280,7 @@ _source: P2 result 2026-10-19 [P2 refs 14-20, 25-30, 36] · capture: browser_fet
 ## Achievement-bound claims
 - Bronze in all 18 Career scenarios completes "Good Start…".
   _source: P1 result 2026-10-19 [refs 2, 3] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · achievement: good_start · achievement-hidden: yes · trigger_type: collection_
-- Gold in all Career scenarios completes "Excellent Finish" (Gold lists not captured for most levels).
+- Gold in all Career scenarios completes "Excellent Finish" (each level's Gold list is in its chapter file).
   _source: P1 result 2026-10-19 [refs 3, 29] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression · achievement: excellent_finish · achievement-hidden: yes · trigger_type: collection_
 - Reaching Career Accreditation Tier 5 (18 Bronze, 2 Silver) is the Career route to "Credit Where It's Due" (highest Accreditation in any non-Sandbox hub).
   _source: P1 result 2026-10-19 [refs 2, 3] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression · achievement: credit_where_its_due · achievement-hidden: yes · trigger_type: progression_
