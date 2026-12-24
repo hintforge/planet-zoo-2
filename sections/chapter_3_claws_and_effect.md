@@ -60,7 +60,7 @@ _source: P1 result 2026-10-19 [ref 20 (wikily.gg/planet-zoo-2/career/sweden-rese
 - Story (opt-in): William has been investigating Envalza's other projects and found "important information"; Sweden is an abandoned, unsanctioned logging camp.
   _source: P1 result 2026-10-19 [ref 20 (wikily.gg/planet-zoo-2/career/sweden-reserve)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 3 · category: lore · spoiler: story_ `[Single source -- verify · class:community-wiki]`
 
-## P2 gate detail (P2 result 2026-10-19; "P2 ref N" numbers are in `../research_briefs/source_register.md`)
+## Gate detail ("P2 ref N" numbers are in `../research_briefs/source_register.md`)
 P2's Bronze lists agree with the P1 lists above.
 _source: P2 result 2026-10-19 [Whisper of the House chapter 3, P2 ref 29; Wikily P2 refs 9-13] · capture: web_fetch (P2 ref 29) / browser_fetch (P2 refs 9-13) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`
 

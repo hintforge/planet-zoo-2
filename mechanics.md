@@ -122,7 +122,7 @@ _source: P1 result 2026-10-19 [ref 8 (wikily.gg/planet-zoo-2/conservation-projec
 - Franchise trading mechanics: a trading-specific guide was not found.
   _source: P1 result 2026-10-19 [absence statement; no read source covers it] · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
 
-## Franchise accreditation gates (P2)
+## Franchise accreditation gates
 Franchise and Sandbox have no authored scenarios; gating is the Accreditation ladder and Conservation Credits. Career and Franchise Accreditation are separate tracks: Career medals do not raise Franchise tier (P2 refs 20, 25, 26, 35; four sources, below the 5-source floor). "P2 ref N" numbers are in `research_briefs/source_register.md`.
 _source: P2 result 2026-10-19 [Wikily P2 ref 20; planetzoo-2.wiki P2 ref 25; Whisper of the House P2 ref 26; GamerBlurb P2 ref 35] · capture: browser_fetch (P2 ref 20) / web_fetch (P2 refs 25, 26, 35) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`
 
@@ -177,7 +177,7 @@ _source: P2 result 2026-10-19 [Primagames P2 ref 32; PowerUp Gaming (powerupgami
 - Sandbox has no gates: no money restrictions, unlimited adoptable animals, settings (breeding/ageing off) editable; creations can be saved as Blueprints for use in other modes "assuming you have the required funds" (P2 ref 31). "Credit Where It's Due" cannot be earned in Sandbox (P2 refs 20, 22).
   _source: P2 result 2026-10-19 [Prima P2 ref 31; Wikily P2 refs 20, 22] · capture: web_fetch (P2 ref 31) / browser_fetch (P2 refs 20, 22) · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:editorial-en]`
 
-## Source cautions (P2)
+## Source cautions
 - P2 found two different sites that look like "the Planet Zoo 2 wiki": planetzoo-2.wiki (a fan wiki consistent with other sources, P2 ref 25) and planet-zoo2.wiki (P2 ref 46), which calls Franchise "multiplayer co-op", cites an "official Player Guides" page nobody else found, and gives save-slot figures. Treat the second as low reliability; its numbers are hypotheses only.
   _source: P2 result 2026-10-19 [planetzoo-2.wiki P2 ref 25; planet-zoo2.wiki P2 ref 46] · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Contradicted across sources -- see notes]`
 - First-game (2019) pages surface in searches for "Planet Zoo 2" (Frontier CMS update notes, the first game's help centre, Steam app 703080 threads); none are used here. "Challenge Mode" existed in the first game; Planet Zoo 2 modes found are Career, Sandbox and Franchise only (a Prima page title asks the question; not read).

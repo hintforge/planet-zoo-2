@@ -6,7 +6,7 @@
 
 Role split (zipper 2026-10-19): this file owns the staff and facility lists and counts; `../mechanics.md` "Economy and guests" keeps the staff operating rules (tiring, pay, Staff Room perks) and points here for the lists.
 
-Category counts only; per-item data was not captured at P1 or P2. Stage 0 marked this category uncertain; P1 confirmed it present.
+Category counts only; per-item data was not captured. Stage 0 marked this category uncertain; P1 confirmed it present.
 
 - Counts from Wikily's navigation: 6 staff types, 36 shops/facilities, 116 enrichment items, 16 barriers, 5 transport rides [ref 1 (wikily.gg/planet-zoo-2)]. The staff page itself was refused at the tool-permission step and not read.
   _source: P1 result 2026-10-19 [ref 1 (wikily.gg/planet-zoo-2)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`

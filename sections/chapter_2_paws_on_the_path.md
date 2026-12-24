@@ -76,7 +76,7 @@ _source: P1 result 2026-10-19 [ref 15 (wikily.gg/planet-zoo-2/career/south-afric
 - Bronze: quarantine and heal a rescued African Wild Dog; research Canine Distemper Virus to L1; adopt the gifted Plains Zebras and cure the sick ones; research Herbivorous Food-based Enrichments L1 and Plains Zebra L1; reach 80% welfare on 3 zebras; train 3 Vets to 2 stars; complete any 10 research levels; set the Learning Resources perk on a Staff Room; place a Staff Room - Large.
   _source: P1 result 2026-10-19 [ref 15 (wikily.gg/planet-zoo-2/career/south-africa)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
 
-## P2 gate detail (P2 result 2026-10-19; "P2 ref N" numbers are in `../research_briefs/source_register.md`)
+## Gate detail ("P2 ref N" numbers are in `../research_briefs/source_register.md`)
 P2's Bronze gate lists for all five levels agree with the P1 lists above.
 _source: P2 result 2026-10-19 [Whisper of the House chapter 2, P2 ref 28 (first part read); Wikily P2 refs 4-8] · capture: web_fetch (P2 ref 28) / browser_fetch (P2 refs 4-8) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
 

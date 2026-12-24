@@ -77,7 +77,7 @@ _source: P2 result 2026-10-19 [Wikily P2 ref 16; Whisper of the House P2 ref 30]
 - Completing the Career unlocks avatar costumes (added in Update 1.0.4) [ref 27, web_fetch].
   _source: P1 result 2026-10-19 [ref 27 (insider-gaming.com, Update 1.0.4 notes)] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Single source -- verify · class:editorial-en]`
 
-## P2 gate detail (P2 result 2026-10-19; "P2 ref N" numbers are in `../research_briefs/source_register.md`)
+## Gate detail ("P2 ref N" numbers are in `../research_briefs/source_register.md`)
 P2's Bronze lists agree with the P1 lists above. Chapter 4 reverses the earlier pattern: no Silver is needed after Maluku Bronze.
 _source: P2 result 2026-10-19 [Whisper of the House chapter 4, P2 ref 30 (2026-10-19); Wikily P2 refs 14-19] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Single source -- verify · class:editorial-en]`
 

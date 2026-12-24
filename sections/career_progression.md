@@ -39,7 +39,7 @@ _source: P1 result 2026-10-19 [refs 2, 9-20 (wikily.gg/planet-zoo-2/career and p
 | 15 | c4_tan | Take Pride | Tanzania Reserve | Wildlife Reserve | 4 | Bronze in Maluku Islands | Unlimited |
 | 16 | c4_chi | Not Much To Sea | Channel Islands | Zoo | 4 | Bronze in Maluku Islands | $45,000 |
 | 17 | c4_swi | From A To Ski | Swiss Alps | Zoo (two sites split by a ski slope) | 4 | Bronze in Maluku Islands | $45,000 |
-| 18 | c4_sgp | Dragon, Ball, Zoo | Singapore | Zoo | 4 | Bronze in Maluku Islands | $45,000 (P2) |
+| 18 | c4_sgp | Dragon, Ball, Zoo | Singapore | Zoo | 4 | Bronze in Maluku Islands | $45,000 |
 
 _source: P1 result 2026-10-19 [refs 2, 21-25 (wikily.gg/planet-zoo-2/career and per-level pages)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_
 `[Single source -- verify · class:community-wiki]` (chapter-4 name and locations also seen in a search excerpt of a second guide, not opened).
@@ -162,11 +162,11 @@ _source: P1 result 2026-10-19 · capture: browser_fetch · confidence: medium (H
 
 > **Cross-system dependency** -- see `../dependencies.md` SEQ-001: weekly conservation projects rotate; whether a missed one returns is unknown.
 
-## Not captured after P1 and P2
-Silver and Gold objective lists: captured by P2 only for chapter 4 (all six levels), Sumatra and part of Great Rift Valley; not captured for East Africa, Nordic Fjords, South East Wales, New England, Scottish Highlands, South Africa, Java, Rural France, Mountain Forests, Sweden Reserve, or Great Rift Valley Gold `[location inventory incomplete]`. Medal rewards beyond those listed as given during Bronze. (Resolved at P2: finished levels can be revisited to earn higher medals; the chapter-4 level whose page was unreadable at P1 was read.)
+## Not captured
+Silver and Gold objective lists: captured by P2 only for chapter 4 (all six levels), Sumatra and part of Great Rift Valley; not captured for East Africa, Nordic Fjords, South East Wales, New England, Scottish Highlands, South Africa, Java, Rural France, Mountain Forests, Sweden Reserve, or Great Rift Valley Gold `[location inventory incomplete]`. Medal rewards beyond those listed as given during Bronze. (Resolved: finished levels can be revisited to earn higher medals; the chapter-4 level whose page was unreadable at P1 was read.)
 _source: P2 result 2026-10-19 [Wikily level pages P2 refs 2-19; Whisper of the House P2 refs 26-30; absence statement for the lists not captured] · capture: browser_fetch (Wikily) / web_fetch (Whisper) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[location inventory incomplete]`
 
-## P2 additions (P2 result 2026-10-19; "P2 ref N" numbers are in `../research_briefs/source_register.md`)
+## More details ("P2 ref N" numbers are in `../research_briefs/source_register.md`)
 P2 corroborates the P1 unlock edges above with independent guides (Whisper of the House, planetzoo-2.wiki, Prima); every edge agrees.
 _source: P2 result 2026-10-19 [planetzoo-2.wiki P2 ref 25; Whisper of the House P2 refs 26-30; Prima P2 refs 31-32] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`
 Because the game is days old and Update 1.0.4 changed medal-unlock behaviour, confidence stays medium and no fact reaches the 5-source `[Confirmed]` floor.
@@ -209,7 +209,7 @@ _source: model analysis, ingestion 2026-10-19 [Wikily accreditation P2 ref 20; P
   _source: P2 result 2026-10-19 [Wikily P2 refs 14, 20]; doctor result 2026-12-08 [Wikily Maluku Islands page; planetzoo2animals.com accreditation page] · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Contradicted across sources -- see notes]`
 
 ### Franchise and Sandbox gate structure
-Moved to `../mechanics.md` ("Franchise accreditation gates (P2)").
+Moved to `../mechanics.md` ("Franchise accreditation gates").
 
 ### Support topology (Planet Hub, saves)
 - Site switching goes through the Planet Hub: in Career "open Planet Hub and travel to East Africa"; the Hub shows locked destinations and their medal requirement ("Progress Blocked" for South East Wales until 5 medals) (P2 refs 25, 26, 27, 28, 35). (Five English sources, derivative families, below the independence floor.)

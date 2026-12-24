@@ -3,7 +3,7 @@
 **status:** research-integrated
 **last_reconciled:** 2026-10-19
 
-Lookup hub for item-class content. Stage 0 marked `upgrades` present; weapons, ammo, consumables, crafting materials and abilities are absent (P1 confirmed: food, feeders and enrichment are habitat objects the player places; there is no player inventory). Support items and builds, uncertain at Stage 0, are present (P1).
+Lookup hub for item-class content. Stage 0 marked `upgrades` present; weapons, ammo, consumables, crafting materials and abilities are absent (P1 confirmed: food, feeders and enrichment are habitat objects the player places; there is no player inventory). Support items and builds, uncertain at Stage 0, are present.
 
 | File | Content | Status |
 |---|---|---|

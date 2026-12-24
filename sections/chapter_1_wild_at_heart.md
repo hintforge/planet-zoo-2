@@ -52,7 +52,7 @@ _source: P1 result 2026-10-19 [ref 10 (wikily.gg/planet-zoo-2/career/east-africa
 - Step order differs between sources: FinalBoss lists giraffe-area and lion-area inspections as steps 1-2, Wikily lists "Locate the Warthog Habitat" first [refs 10, 31] (likely different phrasing of the same intro camera steps).
   _source: P1 result 2026-10-19 [ref 10 (wikily.gg/planet-zoo-2/career/east-africa); ref 31 (finalboss.io chapter 1 walkthrough)] · capture: browser_fetch (ref 10) / web_fetch (ref 31) · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Contradicted across sources -- see notes]`
 
-## P2 gate detail (P2 result 2026-10-19; "P2 ref N" numbers are in `../research_briefs/source_register.md`)
+## Gate detail ("P2 ref N" numbers are in `../research_briefs/source_register.md`)
 P2's Bronze lists for both levels agree with the P1 lists above (a second independent guide, Whisper of the House, plus a fan wiki, P2 ref 25).
 _source: P2 result 2026-10-19 [Whisper of the House chapter 1, P2 ref 27; Wikily P2 refs 2, 3; planetzoo-2.wiki P2 ref 25] · capture: web_fetch (P2 refs 27, 25) / browser_fetch (P2 refs 2, 3) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`
 
@@ -73,7 +73,7 @@ _source: P2 result 2026-10-19 [Whisper of the House chapter 1, P2 ref 27; Wikily
 > **Cross-system dependency** -- see `../dependencies.md` DEP-022.
 
 **East Africa**
-- Entry: Bronze in Great Rift Valley Reserve. Ordered gates (P2): explore (Warthog habitat, an Exhibit, Lion Animal Camera); Aardvark habitat; move the 2 Aardvarks from the Trade Centre (needs a connected Trade Centre path; wait for staff delivery); Aardvark welfare; Shoebill aviary (clear 42 construction objects, suitable Nest); adopt and place 1 Shoebill (wait for delivery); hire 1 additional Keeper and place a Keeper Hut; finalise the Masai Giraffe Release Group (Storage is not the same as a finalised group). Silver switches on inspections, ageing/breeding and escapes; Gold is "substantial species and breeding work"; list not captured.
+- Entry: Bronze in Great Rift Valley Reserve. Ordered gates: explore (Warthog habitat, an Exhibit, Lion Animal Camera); Aardvark habitat; move the 2 Aardvarks from the Trade Centre (needs a connected Trade Centre path; wait for staff delivery); Aardvark welfare; Shoebill aviary (clear 42 construction objects, suitable Nest); adopt and place 1 Shoebill (wait for delivery); hire 1 additional Keeper and place a Keeper Hut; finalise the Masai Giraffe Release Group (Storage is not the same as a finalised group). Silver switches on inspections, ageing/breeding and escapes; Gold is "substantial species and breeding work"; list not captured.
   _source: P2 result 2026-10-19 [Whisper of the House chapter 1, P2 ref 27; Wikily P2 ref 3] · capture: web_fetch (P2 ref 27) / browser_fetch (P2 ref 3) · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`
 - Exit: Bronze unlocks nothing new by itself; guides say to go back to Great Rift Valley for Silver.
   _source: P2 result 2026-10-19 [Whisper of the House chapter 1, P2 ref 27] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:editorial-en]`
