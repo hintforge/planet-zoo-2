@@ -1,7 +1,7 @@
 # Planet Zoo 2 -- Career progression (sites, unlock edges, Accreditation)
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-24
+**last_reconciled:** 2026-12-25
 **research_run:** P1 2026-10-19
 **mode:** Career (offline). Franchise and Sandbox rules are in `../mechanics.md`.
 
@@ -154,11 +154,11 @@ _source: P1 result 2026-10-19 [ref 2 (wikily.gg/planet-zoo-2/career)] · capture
 | Weekly conservation projects (10 at capture) | zoos, offered by FEN | weekly rotation | possibly time-limited because they rotate weekly [ref 8]; whether a missed project returns is unknown `[Hypothesis -- unverified]` |
 | Community Challenges | Franchise only | online, run by Frontier | time-windowed, online-only [refs 5, 32] |
 | Career-completion avatar costumes | Avatar Editor | complete the Career | always-available [ref 27] |
-| Field-research levels for 58 species | Wildlife Reserves | Observation Network built in a reserve AND the species released there [ref 4] | always-available |
+| Field-research levels for 59 species | Wildlife Reserves | Observation Network built in a reserve AND the species released there [ref 4] | always-available |
 
 _source: P1 result 2026-10-19 · capture: browser_fetch · confidence: medium (Hypothesis rows: low) · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_
 
-> **Cross-system dependency** -- see `../dependencies.md` DEP-012: later research levels for 58 species need an Observation Network in a reserve plus a release of the species there.
+> **Cross-system dependency** -- see `../dependencies.md` DEP-012: later research levels for 59 species need an Observation Network in a reserve plus a release of the species there.
 
 > **Cross-system dependency** -- see `../dependencies.md` SEQ-001: weekly conservation projects rotate; whether a missed one returns is unknown.
 

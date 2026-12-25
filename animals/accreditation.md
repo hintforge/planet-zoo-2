@@ -1,7 +1,7 @@
 # Planet Zoo 2 -- Species by Accreditation tier (Career and Franchise)
 
 **status:** research-integrated
-**last_reconciled:** 2026-12-24
+**last_reconciled:** 2026-12-25
 **research_run:** doctor Branch C 2026-10-19; doctor 2026-12-08
 
 Built for an interactive species-unlock lookup. One row per species at launch (136); the changes since launch (the Cheetah, the 1.0.6 and 1.0.10 moves) are in the last section, "After launch", and are not written into the rows; the current tier of every species is in the `species_care_*.md` files. Tier gate rules (medals, zoos, reserves) are in `../sections/career_progression.md` (Career) and `../mechanics.md` (Franchise); this file holds only which species each tier adds. Spoiler layout: three tables, grouped by the highest spoiler tier any column in the row implies (tier 0 starting species; tier 1 species added at tiers 2 and 3; tier 2 species touching tiers 4 and 5). Every claim carries its own `_source:` line.
@@ -26,10 +26,10 @@ _source: doctor Branch C 2026-10-19 [https://allthings.how/planet-zoo-2-how-to-u
 
 > **Cross-system dependency** -- see `../dependencies.md` DEP-025: species are adopted from Animal Trading, which needs a connected Trade Centre.
 
-The "Release group" column says whether Wikily's list of releasable species names the species (104 releasable species at launch, 105 after the Cheetah; page 1 of the index shows 100 names, alphabetical to Western Lowland Gorilla; Wild Boar, White-Tailed Sea-Eagle and White-Backed Vulture are on the reserve release lists instead; the fourth entry on the unread page 2 is not identified, so Yellow Anaconda and Yellow Tang read `unknown`). "no group listed" means the species is not in the releasable list read; it does not state that release is impossible (Wikily's own research pages and counts disagree with the index; see `../items/research_tree.md`, "Contradictions and gaps").
+The "Release group" column says whether Wikily's list of releasable species names the species (104 releasable species at launch, 105 after the Cheetah; all 105 are in `species_release.md`). "no group listed" means the species is not in the releasable list read; it does not state that release is impossible (Wikily's own research pages and counts disagree with the index; see `../items/research_tree.md`, "Contradictions and gaps").
 _source: doctor Branch C 2026-10-19 [https://wikily.gg/planet-zoo-2/release-groups; reserve lists via `reserve_releases.md` (https://insider-gaming.com/planet-zoo-2-wildlife-reserves-releasable-animals/)] · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`
 
-"Other gates" lists edition gating (six Deluxe Edition species: Axolotl, Blue and Gold Fusilier, Golden Eagle, Golden Lion Tamarin, Great Hammerhead, Longfin Batfish; before Update 1.0.10 owning Deluxe did not skip tiers, and reaching a tier does not give Deluxe species you do not own; the Franchise change in 1.0.10 is the next claim) and the release-group research gate where read on the species page (Aardvark: available without research; the eight predators read: research level 3). Research gating for the other species' release groups was not read.
+"Other gates" lists edition gating (six Deluxe Edition species: Axolotl, Blue and Gold Fusilier, Golden Eagle, Golden Lion Tamarin, Great Hammerhead, Longfin Batfish; before Update 1.0.10 owning Deluxe did not skip tiers, and reaching a tier does not give Deluxe species you do not own; the Franchise change in 1.0.10 is the next claim) and the release-group research gate where read on the species page (Aardvark: available without research; the eight predators read: research level 3). The research level that opens each other species' release groups is in the "Release from" column of `species_release.md`.
 _source: doctor Branch C 2026-10-19 [https://insider-gaming.com/planet-zoo-2-all-animals-complete-zoopedia/ (Deluxe Edition column); https://allthings.how/planet-zoo-2-how-to-unlock-all-animals-and-accreditation-tiers/ (six Deluxe species, tiers still apply); https://wikily.gg/planet-zoo-2/release-groups/aardvark and the eight predator pages listed in `reserve_ecosystems.md`] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Corroborated: 2 sources, 1 language -- below 5-source floor]`
 
 Since Update 1.0.10 (9 Nov 2026), Deluxe animals only need Level 1 Accreditation to purchase in Franchise mode, so the Franchise tier shown for the six Deluxe species in the tables below no longer gates buying them there (they must still be owned). Update 1.0.6 (23 Oct 2026) also rebalanced which species sit at which tier, especially easy-to-keep exhibits and fish and the first tier, and the notes do not list the moved species: every tier in the tables below is from sources dated 19 Oct 2026 or earlier and may have changed in either mode. The current tiers and the list of moves were read on 2026-12-24 (see "After launch" at the end of this file).
@@ -68,8 +68,8 @@ _source: official Update 1.0.6 and 1.0.10 notes, planetzoogame.com, read 2026-12
 | Thomson's Gazelle | 1 | 1 | trade | yes | -- |
 | Toco Toucan | 1 | 1 | trade | yes | -- |
 | Wild Boar | 1 | 1 | trade | yes (reserve list) | -- |
-| Yellow Anaconda | 1 | 1 | trade | unknown | -- |
-| Yellow Tang | 1 | 1 | trade | unknown | -- |
+| Yellow Anaconda | 1 | 1 | trade | no group listed | -- |
+| Yellow Tang | 1 | 1 | trade | yes | -- |
 
 _source: doctor Branch C 2026-10-19 [https://gamerant.com/accreditation-planet-zoo-2/ (Career tier 1 and Franchise tier 1 tables); https://allthings.how/planet-zoo-2-how-to-unlock-all-animals-and-accreditation-tiers/ (Franchise tier 1); https://wikily.gg/planet-zoo-2/accreditation (Career tier 1 list); release column https://wikily.gg/planet-zoo-2/release-groups] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Corroborated: 3 sources, 1 language -- below 5-source floor]`
 

@@ -1,12 +1,12 @@
 # Planet Zoo 2 -- Wildlife Reserve ecosystems (requirements, species, dependencies, setup order)
 
 **status:** research-integrated
-**last_reconciled:** 2026-10-19
+**last_reconciled:** 2026-12-25
 **research_run:** doctor Branch C 2026-10-19
 
 Built for an interactive reserve-planner tool. Every claim carries its own `_source:` line. Spoiler layout: general ecosystem rules and the ecosystem tables name no reserve (tier 0); the four chapter 1-3 reserves are in the tier 1 section; Tanzania and Poland (chapter 4) are in the last section at tier 2. Companion file: `reserve_releases.md` (releasable species per reserve).
 
-**Coverage (located vs total):** 32 of 32 ecosystems read (Wikily: "32 ecosystems", 4 biomes: Grassland 10, Temperate 6, Taiga 9, Tropical 7) with Established requirements and Flourishing roles. Species-to-ecosystem needs are read for all 32 ecosystems from the ecosystem side ("animals that need it") and cross-checked against the species side for 9 of 104 releasable species (Aardvark, Lion, Eurasian Brown Bear, African Leopard, African Wild Dog, Spotted Hyena, Grey Wolf, Eurasian Lynx, Sumatran Tiger). The other 95 species pages were not read, so for them the AND-versus-OR reading of a multi-ecosystem need and any "Flourishing" or prey-role requirement are `unknown`. Which species fill the Medium Prey and Small Prey roles was not read. Which of a biome's ecosystems can actually be painted in a given reserve is not stated by any source read (reserve-to-ecosystem mapping goes through the biome and is a hypothesis).
+**Coverage (located vs total):** 32 of 32 ecosystems read (Wikily: "32 ecosystems", 4 biomes: Grassland 10, Temperate 6, Taiga 9, Tropical 7) with Established requirements and Flourishing roles. Species-to-ecosystem needs are read for all 32 ecosystems from the ecosystem side ("animals that need it") and cross-checked against the species side for all 105 releasable species, whose own rows ("either" or "all", Established or Flourishing, required roles) are in `species_release.md`. Which species fill the Medium Prey and Small Prey roles was not read. Which of a biome's ecosystems can actually be painted in a given reserve is not stated by any source read (reserve-to-ecosystem mapping goes through the biome and is a hypothesis).
 _source: doctor Branch C 2026-10-19 [wikily.gg/planet-zoo-2/ecosystems; wikily.gg/planet-zoo-2/release-groups (104 species)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`
 
 ## How ecosystems work
@@ -98,8 +98,8 @@ _source: doctor Branch C 2026-10-19 [https://www.dtgre.com/2026/10/planet-zoo-2-
 
 _source: doctor Branch C 2026-10-19 [https://wikily.gg/planet-zoo-2/ecosystems/forest-swamp; .../grassland-tropical; .../limestone-hills; .../lowland-rainforest; .../montane-rainforest; .../peatland; .../river (all under https://wikily.gg/planet-zoo-2/ecosystems/)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`
 
-Five of the 32 ecosystems have no species listed as needing them (Flooded Grassland, Lake (Loch), Montane Forest (Boreal), Rocky Peaks, Saltmarsh). Whether they exist only to lift the Ecosystem Rating, or are used by species whose pages were not read, is unknown.
-_source: doctor Branch C 2026-10-19 [the five ecosystem pages named; https://wikily.gg/planet-zoo-2/ecosystems/] · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Hypothesis -- unverified]`
+The species pages add three links the ecosystem pages leave out: Brown Trout and Common Rudd accept Lake (Loch) in place of the lake, and the Sunda Pangolin needs Limestone Hills. No species page names the other four ecosystems without a listed species (Flooded Grassland, Montane Forest (Boreal), Rocky Peaks, Saltmarsh), so no release depends on them; what they are for beyond the Ecosystem Rating is not stated.
+_source: Wikily ecosystem pages, https://wikily.gg/planet-zoo-2/ecosystems/, compared with the Wikily species pages in `species_release.md`, read 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`
 
 ## Role-fill lists (who can fill each Flourishing role)
 
@@ -128,7 +128,7 @@ _source: doctor Branch C 2026-10-19 [https://wikily.gg/planet-zoo-2/release-grou
 
 ## Species release requirements (the dependency data)
 
-A species page lists "Ecosystems Required" as one or more rows. Observed forms: a plain ecosystem ("Moorland"), "Either X or Y", and "Flourishing X" (the ecosystem must be Flourishing, not just Established). Separate rows are separate requirements. A row may also require a role to be filled by earlier releases ("Species Roles Required: Medium Prey"). Read on the species side for 9 species:
+A species page lists "Ecosystems Required" as one or more rows. Observed forms: a plain ecosystem ("Moorland"), "Either X or Y", and "Flourishing X" (the ecosystem must be Flourishing, not just Established). Separate rows are separate requirements. A row may also require a role to be filled by earlier releases ("Species Roles Required: Medium Prey"). Nine species are shown here, with the roles they fill; every releasable species' rows are in `species_release.md`:
 
 | Species | Ecosystems Required (verbatim) | Species Roles Required | Release unlock | Roles it fills once released |
 |---|---|---|---|---|
@@ -144,8 +144,8 @@ A species page lists "Ecosystems Required" as one or more rows. Observed forms: 
 
 _source: doctor Branch C 2026-10-19 [https://wikily.gg/planet-zoo-2/release-groups/aardvark; .../lion; .../eurasian-brown-bear; .../african-leopard; .../african-wild-dog; .../spotted-hyena; .../grey-wolf; .../eurasian-lynx; .../sumatran-tiger (all under https://wikily.gg/planet-zoo-2/release-groups/)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`
 
-The ecosystem-side lists in the biome tables match the species-side rows for all 9 species read (for example the Eurasian Brown Bear appears on exactly Lake (Taiga) and Moorland, the Grey Wolf on exactly Open Canopy Forest and Mixed Lowland Forest). So "species that list it" can be read as "species whose release requirements name it"; whether a given multi-ecosystem listing means "either" or "all" is known only for these 9.
-_source: doctor Branch C 2026-10-19 [species pages above compared with the 32 ecosystem pages] · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Hypothesis -- unverified]`
+The ecosystem-side lists in the biome tables match the species-side rows for every releasable species, apart from the three links named under the biome tables. So "species that list it" can be read as "species whose release requirements name it"; whether a species needs one or all of its ecosystems, and which of them Flourishing, is in `species_release.md`.
+_source: Wikily ecosystem pages compared with the Wikily species pages in `species_release.md`, read 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`
 
 > **Cross-system dependency** -- see `../dependencies.md` DEP-016: a reserve takes a Release Group only while that species' release requirements are met.
 
@@ -173,82 +173,108 @@ _source: doctor Branch C 2026-10-19 [https://games.gg/planet-zoo-2/guides/planet
 The reserve-to-ecosystem availability is an inference through the biome.
 _source: model analysis, doctor Branch C 2026-10-19 [games.gg biome per reserve; Wikily biome per ecosystem] · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Hypothesis -- unverified]`
 
-Setup orders use two numbers per ecosystem: "rows" = nature-object rows plus one for each extra (water, elevation). Rows: Grassland 2; Riverine 3; Dense Forest 4; Savannah 5; Swamp 5; Lake (Taiga) 2; Moorland 3; Mixed Lowland Forest 6; Montane Forest 7; Peatland 2; Forest Swamp 4; Lowland Rainforest 7 (counted from the tables above).
+Setup orders use one number per ecosystem: "rows" = nature-object rows plus one for each extra (water, elevation). Grassland biome: Watering Hole 1; Grassland 2; Riverine 3; Dense Forest 4; Savannah 5; Shrubland 5; Swamp 5. Taiga: Lake (Taiga) 2; Moorland 3; Mixed Lowland Forest 6; Montane Forest 7. Tropical: Grassland (Tropical) 1; River 2; Peatland 2; Limestone Hills 3; Forest Swamp 4; Montane Rainforest 6; Lowland Rainforest 7. Temperate: Pastures 2; Lowland Marsh 4; Closed Canopy Forest 5; Lake (Temperate) 6; Open Canopy Forest 6; Fen Wetland 6 (counted from the tables above).
 
 ### Rules used for every suggested order (the guide's reasoning, not a quoted guide)
 
-1. Establish an ecosystem only if some species on the reserve's releasable list names it (or it is a stated prerequisite); choose the smallest set of ecosystems that lets every listed species be released, reading each "list it" species as satisfied by any one listed ecosystem (a lower bound; if a species really needs all its listed ecosystems the set grows).
-2. Simplest first: among ecosystems with no unmet prerequisite, establish the one with the fewest rows first; ties go to the ecosystem that is a Flourishing prerequisite, then to the one releasing more species.
-3. Release each species as soon as one ecosystem it names is Established.
+1. Establish an ecosystem only if some species on the reserve's releasable list needs it, and choose the smallest set that satisfies every row of every species' release requirements ("Either X or Y" is satisfied by one of the two; separate rows are all needed).
+2. Simplest first: among the ecosystems still to set up, establish the one with the fewest rows first; ties go to the ecosystem that is a Flourishing prerequisite, then to the one releasing more species.
+3. Release each species as soon as all its rows are met.
 4. Prerequisites first: before a species with a "Flourishing X" row, X is established and its roles are filled by earlier releases (roles read from the role-fill lists, restricted to the reserve's own list).
-5. Predators last: a species with a prey-role requirement is released after the herbivore waves. Which species supply Medium Prey and Small Prey was not read, so that role is assumed to be satisfied by the herbivore waves (unverified).
-_source: model analysis, doctor Branch C 2026-10-19 [rules applied to the tables in this file; no source states an order] · capture: manual_paste · confidence: low · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Derived -- from requirements in this file; no source states an order]`
+5. Predators late: a species with a prey-role requirement is released after the herbivore waves, and a species that needs the Predators role comes after the predators. Which species supply Medium Prey and Small Prey was not read, so that role is assumed to be satisfied by the herbivore waves (unverified).
+_source: model analysis 2026-12-25 [rules applied to the tables in this file and in `species_release.md`; no source states an order] · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Derived -- from requirements in this guide; no source states an order]`
 
 ### Great Rift Valley Reserve (Grassland biome)
 
 Releasable list (27 per `reserve_releases.md`): Aardvark, African Leopard, African Savannah Elephant, African Tigerfish, African Wild Dog, Black Rhinoceros, Black Wildebeest, Blue Wildebeest, Blunthead Cichlid, Cape Buffalo, Common Hippopotamus, Common Warthog, Gemsbok, Greater Flamingo, Lion, Masai Giraffe, Meerkat, Nile Monitor, Nyala, Plains Zebra, Reticulated Giraffe, Sable Antelope, Secretarybird, Shoebill, Spotted Hyena, Springbok, White-Backed Vulture. Each of the 27 appears in at least one Grassland-biome ecosystem's "species that list it".
 _source: doctor Branch C 2026-10-19 [reserve list from https://insider-gaming.com/planet-zoo-2-wildlife-reserves-releasable-animals/ via `reserve_releases.md`; https://games.gg/planet-zoo-2/guides/planet-zoo-2-all-wildlife-reserves-and-releasable-animals/ lists 26 without a 27th named; ecosystem listings from the Wikily pages above] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Contradicted across sources -- see notes]`
 
-Count conflict: games.gg's list for this reserve has 26 names (its own summary table says 27) and includes Meerkat; the insider-gaming list used in `reserve_releases.md` has 27. Treated as 27 here; the species-level mapping above is unaffected.
-_source: doctor Branch C 2026-10-19 [https://games.gg/planet-zoo-2/guides/planet-zoo-2-all-wildlife-reserves-and-releasable-animals/; https://insider-gaming.com/planet-zoo-2-wildlife-reserves-releasable-animals/] · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Contradicted across sources -- see notes]`
+Count conflict: games.gg's list for this reserve has 26 names (its own summary table says 27) and includes Meerkat; the insider-gaming list used in `reserve_releases.md` has 27. Treated as 27 here; the species-level mapping above is unaffected. The Cheetah, added in Update 1.0.13, is on neither list; Wikily's Cheetah page names this reserve as suitable.
+_source: doctor Branch C 2026-10-19 [https://games.gg/planet-zoo-2/guides/planet-zoo-2-all-wildlife-reserves-and-releasable-animals/; https://insider-gaming.com/planet-zoo-2-wildlife-reserves-releasable-animals/]; Wikily species pages via `species_release.md`, read 2026-12-24 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Contradicted across sources -- see notes]`
 
-Smallest ecosystem set for the whole list (lower bound): **Grassland, Riverine, Dense Forest, Savannah, Swamp** (5). Swamp alone serves African Tigerfish, Blunthead Cichlid, Common Hippopotamus and Shoebill; Dense Forest alone serves Cape Buffalo, Masai Giraffe, Nyala and Reticulated Giraffe; Grassland alone serves Black Rhinoceros, both wildebeests and Secretarybird; Savannah alone serves Gemsbok, Meerkat and White-Backed Vulture; the Lion's two rows force Savannah (Flourishing) plus Riverine or Rocky Hills. Fewer than 5 cannot cover the list.
-_source: model analysis, doctor Branch C 2026-10-19 [ecosystem tables and species rows in this file] · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Derived -- from requirements in this file; no source states an order]`
+Smallest ecosystem set for the whole list: **Watering Hole, Grassland, Riverine, Dense Forest, Savannah, Swamp** (6). The Plains Zebra needs Watering Hole as well as Grassland. Riverine is the one water ecosystem that serves the Lion, Spotted Hyena, African Wild Dog, African Leopard, Greater Flamingo, Nile Monitor and African Savannah Elephant together. Swamp alone serves African Tigerfish, Blunthead Cichlid, Common Hippopotamus and Shoebill; Dense Forest alone serves Cape Buffalo, both giraffes and Nyala; Savannah alone serves Gemsbok and Meerkat. Four of the six must also be Flourishing: Grassland (Sable Antelope), Dense Forest (African Leopard), Savannah (Lion, African Savannah Elephant) and Riverine (African Savannah Elephant).
+_source: model analysis 2026-12-25 [ecosystem tables in this file; species rows in `species_release.md`] · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Derived -- from requirements in this guide; no source states an order]`
 
 **Suggested setup order, Great Rift Valley Reserve** (confidence low):
-1. Grassland (2 rows). Release Black Rhinoceros, Black Wildebeest, Blue Wildebeest, Plains Zebra, Springbok, Common Warthog, Sable Antelope, Secretarybird.
-2. Riverine (3 rows). Release Greater Flamingo, Nile Monitor, African Savannah Elephant.
-3. Dense Forest (4 rows). Release Cape Buffalo, Masai Giraffe, Reticulated Giraffe, Nyala.
-4. Savannah (5 rows, Flourishing prerequisite for the Lion, so it goes before Swamp on the tie). Release Aardvark, Gemsbok, Meerkat, White-Backed Vulture.
-5. Swamp (5 rows). Release Common Hippopotamus, African Tigerfish, Blunthead Cichlid, Shoebill.
-6. Make Savannah Flourishing: its roles are Scavengers (Secretarybird, Nile Monitor, White-Backed Vulture are already released), Low Browsers (Black Rhinoceros, Cape Buffalo, Sable Antelope) and Terrestrial Seed Dispersers (many already released).
-7. Make Dense Forest Flourishing: High Browsers (African Savannah Elephant, both giraffes) and Terrestrial Seed Dispersers.
-8. Predators last: Spotted Hyena (Sandy Plain or Riverine, so Riverine from step 2 serves), African Wild Dog (Savannah plus Riverine), Lion (Flourishing Savannah plus Riverine), African Leopard (Flourishing Dense Forest plus Riverine). All need Medium Prey filled.
-_source: model analysis, doctor Branch C 2026-10-19 [rules 1-5 above applied to this reserve] · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Derived -- from requirements in this file; no source states an order]`
+1. Watering Hole (water area only). Nothing to release from it alone; the Plains Zebra and Greater Flamingo use it with a second ecosystem.
+2. Grassland (2 rows). Release Black Rhinoceros, Black Wildebeest, Blue Wildebeest, Plains Zebra, Springbok, Common Warthog, Secretarybird.
+3. Make Grassland Flourishing: Grazers (either wildebeest, Plains Zebra, Springbok) and Soil Rooters (Common Warthog).
+4. Riverine (3 rows). Release Greater Flamingo.
+5. Dense Forest (4 rows). Release Cape Buffalo, Masai Giraffe, Reticulated Giraffe, Nyala.
+6. Make Dense Forest Flourishing: High Browsers (either giraffe) and Terrestrial Seed Dispersers (Cape Buffalo, Nyala and others).
+7. Savannah (5 rows, Flourishing prerequisite for the Lion and the elephant, so it goes before Swamp on the tie). Release Aardvark, Gemsbok, Meerkat, Sable Antelope.
+8. Make Savannah Flourishing: Scavengers (Secretarybird), Low Browsers (Black Rhinoceros, Cape Buffalo, Sable Antelope) and Terrestrial Seed Dispersers (many already released).
+9. Swamp (5 rows). Release Common Hippopotamus, African Tigerfish, Blunthead Cichlid, Shoebill.
+10. Make Riverine Flourishing: Wetland Engineers (Common Hippopotamus) and Underwater Grazers (Blunthead Cichlid).
+11. African Savannah Elephant (Flourishing Savannah plus Flourishing Riverine).
+12. Predators: Spotted Hyena (Riverine), African Wild Dog (Savannah plus Riverine), Lion (Flourishing Savannah plus Riverine), African Leopard (Flourishing Dense Forest plus Riverine). All need Medium Prey filled.
+13. Release White-Backed Vulture, Nile Monitor (both need the Predators role filled, so they follow step 12).
+_source: model analysis 2026-12-25 [rules 1-5 above applied to this reserve; species rows in `species_release.md`] · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Derived -- from requirements in this guide; no source states an order]`
 
 ### Scottish Highlands (Taiga biome)
 
-Releasable list (11): Brown Trout, Common Rudd, Eurasian Beaver, Eurasian Lynx, Golden Eagle, Grey Wolf, Long-Eared Owl, Mountain Hare, Red Deer, White-Tailed Sea-Eagle, Wild Boar. Golden Eagle may be Deluxe-only (see `roster.md`). Lake (Loch) is a Taiga ecosystem with no species listed; its name suggests a Scottish role but no source says so.
-_source: doctor Branch C 2026-10-19 [reserve list via `reserve_releases.md` (insider-gaming); Wikily ecosystem pages] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
+Releasable list (11): Brown Trout, Common Rudd, Eurasian Beaver, Eurasian Lynx, Golden Eagle, Grey Wolf, Long-Eared Owl, Mountain Hare, Red Deer, White-Tailed Sea-Eagle, Wild Boar. Golden Eagle may be Deluxe-only (see `roster.md`). Lake (Loch) is a Taiga ecosystem that can stand in for the lake for Brown Trout and Common Rudd only.
+_source: doctor Branch C 2026-10-19 [reserve list via `reserve_releases.md` (insider-gaming); Wikily ecosystem pages]; Wikily species pages via `species_release.md`, read 2026-12-24 · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
 
-Smallest ecosystem set (lower bound): **Lake (Taiga), Moorland, Mixed Lowland Forest, Montane Forest** (4): Lake (Taiga) serves Brown Trout, Common Rudd, Eurasian Beaver, Golden Eagle, White-Tailed Sea-Eagle; Moorland serves Mountain Hare; Mixed Lowland Forest serves Wild Boar, Red Deer, Long-Eared Owl and the Grey Wolf (Flourishing); the Lynx needs Mixed Lowland Forest and Montane Forest.
-_source: model analysis, doctor Branch C 2026-10-19 [ecosystem tables and species rows in this file] · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Derived -- from requirements in this file; no source states an order]`
+Smallest ecosystem set: **Lake (Taiga), Moorland, Mixed Lowland Forest, Montane Forest** (4). Two of them must also be Flourishing: Lake (Taiga) for the Golden Eagle and the White-Tailed Sea-Eagle, Mixed Lowland Forest for the Grey Wolf. The Lynx needs Mixed Lowland Forest and Montane Forest.
+_source: model analysis 2026-12-25 [ecosystem tables in this file; species rows in `species_release.md`] · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Derived -- from requirements in this guide; no source states an order]`
 
 **Suggested setup order, Scottish Highlands** (confidence low):
-1. Lake (Taiga) (2 rows). Release Brown Trout, Common Rudd, Eurasian Beaver, Golden Eagle, White-Tailed Sea-Eagle.
-2. Moorland (3 rows). Release Mountain Hare.
-3. Mixed Lowland Forest (6 rows). Release Wild Boar, Red Deer, Long-Eared Owl.
-4. Make Mixed Lowland Forest Flourishing: Low Browsers (Red Deer), Terrestrial Seed Dispersers (Red Deer, Mountain Hare), Terrestrial Spore Dispersers (Wild Boar), all already released.
-5. Grey Wolf (Flourishing Mixed Lowland Forest; Medium Prey and Small Prey filled).
-6. Montane Forest (7 rows, elevation above 50m). Release Eurasian Lynx (also needs Mixed Lowland Forest and Medium Prey).
-_source: model analysis, doctor Branch C 2026-10-19 [rules 1-5 above applied to this reserve] · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Derived -- from requirements in this file; no source states an order]`
+1. Lake (Taiga) (2 rows). Release Brown Trout, Common Rudd, Eurasian Beaver.
+2. Make Lake (Taiga) Flourishing: Wetland Engineers (Eurasian Beaver) and Underwater Grazers (Common Rudd).
+3. Release Golden Eagle, White-Tailed Sea-Eagle (both need Flourishing Lake).
+4. Moorland (3 rows). Release Mountain Hare.
+5. Mixed Lowland Forest (6 rows). Release Wild Boar, Red Deer, Long-Eared Owl.
+6. Make Mixed Lowland Forest Flourishing: Low Browsers (Red Deer), Terrestrial Seed Dispersers (Red Deer, Mountain Hare), Terrestrial Spore Dispersers (Wild Boar), all already released.
+7. Grey Wolf (Flourishing Mixed Lowland Forest; Medium Prey and Small Prey filled).
+8. Montane Forest (7 rows, elevation above 50m). Release Eurasian Lynx (also needs Mixed Lowland Forest and Medium Prey).
+_source: model analysis 2026-12-25 [rules 1-5 above applied to this reserve; species rows in `species_release.md`] · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Derived -- from requirements in this guide; no source states an order]`
 
 ### Sweden Reserve (Taiga biome)
 
 Releasable list (12): the Scottish Highlands list plus Eurasian Brown Bear. The Sweden Career level objectives (Bronze) are Red Deer x1, Wild Boar x1 and Grey Wolf x1 released, and a Biodiversity Rating of 2.5 stars.
 _source: doctor Branch C 2026-10-19 [reserve list via `reserve_releases.md`; https://wikily.gg/planet-zoo-2/career/sweden-reserve (Bronze objectives)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
 
-Smallest ecosystem set (lower bound): the same four as the Scottish Highlands; the Brown Bear adds no new ecosystem (Moorland plus Flourishing Lake).
-_source: model analysis, doctor Branch C 2026-10-19 [ecosystem tables and species rows in this file] · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Derived -- from requirements in this file; no source states an order]`
+Smallest ecosystem set: the same four as the Scottish Highlands; the Brown Bear adds no new ecosystem (Moorland plus Flourishing Lake). The Career Bronze releases (Red Deer, Wild Boar, Grey Wolf) are done after step 8.
+_source: model analysis 2026-12-25 [ecosystem tables in this file; species rows in `species_release.md`; Career objectives from Wikily's Sweden page] · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Derived -- from requirements in this guide; no source states an order]`
 
-**Suggested setup order, Sweden Reserve** (confidence low): steps 1-6 as the Scottish Highlands, with these changes. After step 1 the Flourishing Lake (Taiga) is reachable: Wetland Engineers (Eurasian Beaver) and Underwater Grazers (Common Rudd, the only one of the three on this list) are both released in step 1, so make the lake Flourishing at that point; then release the Eurasian Brown Bear last (Moorland plus Flourishing Lake; no prey role listed). The Career Bronze objective (Red Deer, Wild Boar, Grey Wolf) is met after step 5.
-_source: model analysis, doctor Branch C 2026-10-19 [rules 1-5 above applied to this reserve; Career objectives from Wikily Sweden page] · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Derived -- from requirements in this file; no source states an order]`
+**Suggested setup order, Sweden Reserve** (confidence low):
+1. Lake (Taiga) (2 rows). Release Brown Trout, Common Rudd, Eurasian Beaver.
+2. Make Lake (Taiga) Flourishing: Wetland Engineers (Eurasian Beaver) and Underwater Grazers (Common Rudd).
+3. Release Golden Eagle, White-Tailed Sea-Eagle (both need Flourishing Lake).
+4. Moorland (3 rows). Release Mountain Hare.
+5. Eurasian Brown Bear (Moorland plus Flourishing Lake; no prey role listed).
+6. Mixed Lowland Forest (6 rows). Release Wild Boar, Red Deer, Long-Eared Owl.
+7. Make Mixed Lowland Forest Flourishing: Low Browsers (Red Deer), Terrestrial Seed Dispersers (Red Deer, Mountain Hare), Terrestrial Spore Dispersers (Wild Boar), all already released.
+8. Grey Wolf (Flourishing Mixed Lowland Forest; Medium Prey and Small Prey filled).
+9. Montane Forest (7 rows, elevation above 50m). Release Eurasian Lynx (also needs Mixed Lowland Forest and Medium Prey).
+_source: model analysis 2026-12-25 [rules 1-5 above applied to this reserve; species rows in `species_release.md`] · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Derived -- from requirements in this guide; no source states an order]`
 
 ### Sumatra Reserve (Tropical biome)
 
 Releasable list (15): Asian Elephant, Asian Small-Clawed Otter, Binturong, Clown Loach, Giant Gourami, Great Hornbill, Long-Tailed Parakeet, Malayan Tapir, North Sulawesi Babirusa, Saltwater Crocodile, Siamang, Sumatran Orangutan, Sumatran Tiger, Sun Bear, Sunda Pangolin.
 _source: doctor Branch C 2026-10-19 [reserve list via `reserve_releases.md` (insider-gaming); https://games.gg/planet-zoo-2/guides/planet-zoo-2-all-wildlife-reserves-and-releasable-animals/ gives the same 15] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Corroborated: 2 sources, 1 language -- below 5-source floor]`
 
-Smallest ecosystem set (lower bound): **Peatland, Forest Swamp, Lowland Rainforest** (3). Lowland Rainforest serves Binturong, Great Hornbill, Malayan Tapir, North Sulawesi Babirusa, Siamang, Sun Bear, Sunda Pangolin and the Sumatran Tiger (Flourishing); Forest Swamp serves Asian Elephant, Clown Loach, Giant Gourami, Long-Tailed Parakeet and Saltwater Crocodile; Peatland serves Asian Small-Clawed Otter and Sumatran Orangutan. Fewer than 3 cannot cover the list (the Elephant needs Forest Swamp or Grassland (Tropical), the Orangutan needs Peatland or Montane Rainforest, and Lowland Rainforest is the only home of several species).
-_source: model analysis, doctor Branch C 2026-10-19 [ecosystem tables and species rows in this file] · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Derived -- from requirements in this file; no source states an order]`
+Smallest ecosystem set: **all seven Tropical ecosystems**. The Asian Elephant needs Flourishing Grassland and Flourishing Forest Swamp; the Asian Small-Clawed Otter needs River and Peatland; the Sumatran Orangutan needs Peatland and Flourishing Montane Rainforest; the Siamang needs both rainforests; the Sun Bear and Sunda Pangolin need Lowland Rainforest and Limestone Hills. Five must also be Flourishing: Grassland (Tropical) and Forest Swamp (elephant), Forest Swamp and River (Saltwater Crocodile), Montane Rainforest (orangutan) and Lowland Rainforest (Sumatran Tiger).
+_source: model analysis 2026-12-25 [ecosystem tables in this file; species rows in `species_release.md`] · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Derived -- from requirements in this guide; no source states an order]`
 
 **Suggested setup order, Sumatra Reserve** (confidence low):
-1. Peatland (2 rows). Release Sumatran Orangutan, Asian Small-Clawed Otter.
-2. Forest Swamp (4 rows). Release Asian Elephant, Clown Loach, Giant Gourami, Saltwater Crocodile, Long-Tailed Parakeet.
-3. Lowland Rainforest (7 rows, elevation below 70m). Release Binturong, Malayan Tapir, North Sulawesi Babirusa, Sunda Pangolin, Sun Bear, Siamang, Great Hornbill.
-4. Make Lowland Rainforest Flourishing: Low Browsers (North Sulawesi Babirusa), Terrestrial Seed Dispersers (Asian Elephant, Binturong, Siamang, Sumatran Orangutan, Malayan Tapir, Sun Bear), Terrestrial Pollinators (Binturong, Sumatran Orangutan); the Orangutan from Peatland is what makes this a cross-ecosystem dependency.
-5. Sumatran Tiger last (Flourishing Lowland Rainforest; Medium Prey filled).
-_source: model analysis, doctor Branch C 2026-10-19 [rules 1-5 above applied to this reserve] · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Derived -- from requirements in this file; no source states an order]`
+1. Grassland (Tropical) (1 row). Nothing to release from it yet; the Asian Elephant needs it Flourishing.
+2. River (2 rows, Flourishing prerequisite for the Saltwater Crocodile, so it goes before Peatland on the tie). Release Clown Loach, Giant Gourami.
+3. Make River Flourishing: Underwater Grazers (Giant Gourami).
+4. Peatland (2 rows). Release Asian Small-Clawed Otter.
+5. Limestone Hills (3 rows). Nothing to release from it yet; the Sun Bear and Sunda Pangolin also need Lowland Rainforest.
+6. Forest Swamp (4 rows). Release Long-Tailed Parakeet.
+7. Montane Rainforest (6 rows, elevation above 95m). Release Great Hornbill.
+8. Lowland Rainforest (7 rows, elevation below 70m). Release Binturong, Malayan Tapir, North Sulawesi Babirusa, Siamang, Sun Bear, Sunda Pangolin.
+9. Make Montane Rainforest Flourishing: Aerial Seed Dispersers (Great Hornbill, Long-Tailed Parakeet), Soil Rooters (North Sulawesi Babirusa, Sun Bear, Sunda Pangolin), Aerial Foragers (Great Hornbill).
+10. Sumatran Orangutan (Flourishing Montane Rainforest plus Peatland).
+11. Make Grassland (Tropical) Flourishing: Grazers (Malayan Tapir), Soil Rooters (North Sulawesi Babirusa, Sun Bear, Sunda Pangolin), Terrestrial Foragers (Binturong, Siamang, Sumatran Orangutan).
+12. Make Forest Swamp Flourishing: Low Browsers (North Sulawesi Babirusa), Wetland Engineers (Asian Small-Clawed Otter), Underwater Grazers (Giant Gourami).
+13. Asian Elephant (Flourishing Grassland plus Flourishing Forest Swamp).
+14. Make Lowland Rainforest Flourishing: Low Browsers (North Sulawesi Babirusa), Terrestrial Seed Dispersers (Binturong, Malayan Tapir, Siamang and others), Terrestrial Pollinators (Binturong, Sumatran Orangutan).
+15. Predators: Saltwater Crocodile (Flourishing River plus Flourishing Forest Swamp), Sumatran Tiger (Flourishing Lowland Rainforest). Both need Medium Prey filled.
+_source: model analysis 2026-12-25 [rules 1-5 above applied to this reserve; species rows in `species_release.md`] · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Derived -- from requirements in this guide; no source states an order]`
 
 ## Chapter 4 reserves (late-game, puzzle-tier 2)
 
@@ -257,38 +283,61 @@ _source: doctor Branch C 2026-10-19 [https://games.gg/planet-zoo-2/guides/planet
 
 ### Tanzania Reserve (Grassland biome; late-game, puzzle-tier 2)
 
-Releasable list (28 per `reserve_releases.md`): the Great Rift Valley list minus Meerkat, plus Common Ostrich and Thomson's Gazelle. games.gg lists 27 names for this reserve (its own table says 29) and omits Meerkat as well.
-_source: doctor Branch C 2026-10-19 [reserve list via `reserve_releases.md` (insider-gaming); https://games.gg/planet-zoo-2/guides/planet-zoo-2-all-wildlife-reserves-and-releasable-animals/] · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Contradicted across sources -- see notes]`
+Releasable list (28 per `reserve_releases.md`): the Great Rift Valley list minus Meerkat, plus Common Ostrich and Thomson's Gazelle. games.gg lists 27 names for this reserve (its own table says 29) and omits Meerkat as well. The Cheetah, added in Update 1.0.13, is on neither list; Wikily's Cheetah page names this reserve as suitable.
+_source: doctor Branch C 2026-10-19 [reserve list via `reserve_releases.md` (insider-gaming); https://games.gg/planet-zoo-2/guides/planet-zoo-2-all-wildlife-reserves-and-releasable-animals/]; Wikily species pages via `species_release.md`, read 2026-12-24 · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Contradicted across sources -- see notes]`
 
-Smallest ecosystem set (lower bound): the same five as the Great Rift Valley (Grassland, Riverine, Dense Forest, Savannah, Swamp); the added Common Ostrich names Grassland, Savannah or Shrubland and Thomson's Gazelle names Grassland.
-_source: model analysis, doctor Branch C 2026-10-19 [ecosystem tables and species rows in this file] · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Derived -- from requirements in this file; no source states an order]`
+Smallest ecosystem set: the same six as the Great Rift Valley plus **Shrubland** (7), because the Common Ostrich needs Shrubland as well as Savannah or Grassland. Thomson's Gazelle needs only Grassland.
+_source: model analysis 2026-12-25 [ecosystem tables in this file; species rows in `species_release.md`] · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Derived -- from requirements in this guide; no source states an order]`
 
-**Suggested setup order, Tanzania Reserve** (confidence low): as the Great Rift Valley order, with Common Ostrich and Thomson's Gazelle released at step 1 (Grassland) and no Meerkat at step 4.
-_source: model analysis, doctor Branch C 2026-10-19 [rules 1-5 above applied to this reserve] · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Derived -- from requirements in this file; no source states an order]`
+**Suggested setup order, Tanzania Reserve** (confidence low):
+1. Watering Hole (water area only). Nothing to release from it alone; the Plains Zebra and Greater Flamingo use it with a second ecosystem.
+2. Grassland (2 rows). Release Black Rhinoceros, Black Wildebeest, Blue Wildebeest, Plains Zebra, Springbok, Thomson's Gazelle, Common Warthog, Secretarybird.
+3. Make Grassland Flourishing: Grazers (either wildebeest, Plains Zebra, Springbok, Thomson's Gazelle) and Soil Rooters (Common Warthog).
+4. Riverine (3 rows). Release Greater Flamingo.
+5. Dense Forest (4 rows). Release Cape Buffalo, Masai Giraffe, Reticulated Giraffe, Nyala.
+6. Make Dense Forest Flourishing: High Browsers (either giraffe) and Terrestrial Seed Dispersers (Cape Buffalo, Nyala and others).
+7. Savannah (5 rows, Flourishing prerequisite for the Lion and the elephant, so it goes first of the three with 5 rows). Release Aardvark, Gemsbok, Sable Antelope.
+8. Make Savannah Flourishing: Scavengers (Secretarybird), Low Browsers (Black Rhinoceros, Cape Buffalo, Sable Antelope) and Terrestrial Seed Dispersers (many already released).
+9. Swamp (5 rows). Release Common Hippopotamus, African Tigerfish, Blunthead Cichlid, Shoebill.
+10. Make Riverine Flourishing: Wetland Engineers (Common Hippopotamus) and Underwater Grazers (Blunthead Cichlid).
+11. African Savannah Elephant (Flourishing Savannah plus Flourishing Riverine).
+12. Shrubland (5 rows). Release Common Ostrich.
+13. Predators: Spotted Hyena (Riverine), African Wild Dog (Savannah plus Riverine), Lion (Flourishing Savannah plus Riverine), African Leopard (Flourishing Dense Forest plus Riverine). All need Medium Prey filled.
+14. Release White-Backed Vulture, Nile Monitor (both need the Predators role filled, so they follow step 13).
+_source: model analysis 2026-12-25 [rules 1-5 above applied to this reserve; species rows in `species_release.md`] · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Derived -- from requirements in this guide; no source states an order]`
 
 ### Poland Reserve (Temperate biome; late-game, puzzle-tier 2)
 
 Releasable list (11 per `reserve_releases.md`): Brown Trout, Common Rudd, Eurasian Beaver, Eurasian Bittern, European Bison, Golden Eagle, Grey Wolf, Long-Eared Owl, Red Deer, White-Tailed Sea-Eagle, Wild Boar. games.gg lists 10 (no Eurasian Bittern) while its own table says 11, and states that taiga-only species such as the Eurasian Lynx and Mountain Hare cannot be released here.
 _source: doctor Branch C 2026-10-19 [reserve list via `reserve_releases.md` (insider-gaming); https://games.gg/planet-zoo-2/guides/planet-zoo-2-all-wildlife-reserves-and-releasable-animals/] · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Contradicted across sources -- see notes]`
 
-Smallest ecosystem set (lower bound): **Pastures, Closed Canopy Forest, Open Canopy Forest, Lake (Temperate), and one of Lowland Marsh or Fen Wetland** (5). In the Temperate biome the Red Deer can only use Pastures (its other listing, Mixed Lowland Forest, is Taiga), the Long-Eared Owl only Closed Canopy Forest, the Wild Boar only Open Canopy Forest, the Grey Wolf only Flourishing Open Canopy Forest, the Eurasian Bittern Fen Wetland or Lowland Marsh, and the five water species Lake (Temperate).
-_source: model analysis, doctor Branch C 2026-10-19 [ecosystem tables and species rows in this file] · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Derived -- from requirements in this file; no source states an order]`
+Smallest ecosystem set: **all six Temperate ecosystems**. The Eurasian Bittern needs Fen Wetland and a Flourishing Lowland Marsh; the European Bison needs Pastures plus both canopy forests Flourishing; the Golden Eagle and White-Tailed Sea-Eagle need the lake Flourishing; the Grey Wolf needs Open Canopy Forest Flourishing. In this biome the Red Deer can only use Pastures and the Long-Eared Owl only Closed Canopy Forest (their other option is a Taiga forest).
+_source: model analysis 2026-12-25 [ecosystem tables in this file; species rows in `species_release.md`] · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Derived -- from requirements in this guide; no source states an order]`
 
 > **Cross-system dependency** -- see `../dependencies.md` DEP-028: a Gold objective for Flourishing ecosystems rests on releases that fill the ecosystems' roles.
 
 **Suggested setup order, Poland Reserve** (confidence low):
-1. Pastures (2 rows). Release Red Deer, European Bison.
-2. Lowland Marsh (4 rows; chosen over Fen Wetland, which has 5 rows plus water). Release Eurasian Bittern.
+1. Pastures (2 rows). Release Red Deer.
+2. Lowland Marsh (4 rows). Nothing to release from it yet; the Eurasian Bittern needs it Flourishing.
 3. Closed Canopy Forest (5 rows). Release Long-Eared Owl.
-4. Lake (Temperate) (6 rows; ties Open Canopy Forest, goes first because it releases five species). Release Brown Trout, Common Rudd, Eurasian Beaver, Golden Eagle, White-Tailed Sea-Eagle.
-5. Open Canopy Forest (6 rows). Release Wild Boar.
-6. Make Open Canopy Forest Flourishing: Low Browsers (Red Deer), Terrestrial Seed Dispersers (Red Deer, European Bison), Terrestrial Spore Dispersers (Wild Boar), all already released.
-7. Grey Wolf last (Flourishing Open Canopy Forest; Medium Prey and Small Prey filled).
-_source: model analysis, doctor Branch C 2026-10-19 [rules 1-5 above applied to this reserve] · capture: browser_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Derived -- from requirements in this file; no source states an order]`
+4. Make Closed Canopy Forest Flourishing: Low Browsers and Terrestrial Seed Dispersers (Red Deer), Aerial Foragers (Long-Eared Owl).
+5. Lake (Temperate) (6 rows; first of the three with 6 rows because the most animals depend on it). Release Brown Trout, Common Rudd, Eurasian Beaver.
+6. Make Lake (Temperate) Flourishing: Underwater Grazers (Common Rudd).
+7. Release Golden Eagle, White-Tailed Sea-Eagle (both need Flourishing Lake).
+8. Make Lowland Marsh Flourishing: Wetland Engineers and Terrestrial Foragers (Eurasian Beaver fills both).
+9. Open Canopy Forest (6 rows). Release Wild Boar.
+10. Make Open Canopy Forest Flourishing: Low Browsers and Terrestrial Seed Dispersers (Red Deer), Terrestrial Spore Dispersers (Wild Boar), all already released.
+11. European Bison (Pastures plus Flourishing Open Canopy Forest and Flourishing Closed Canopy Forest).
+12. Fen Wetland (6 rows). Release Eurasian Bittern (also needs Flourishing Lowland Marsh).
+13. Grey Wolf last (Flourishing Open Canopy Forest; Medium Prey and Small Prey filled).
+_source: model analysis 2026-12-25 [rules 1-5 above applied to this reserve; species rows in `species_release.md`] · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Derived -- from requirements in this guide; no source states an order]`
+
+That order makes four ecosystems Flourishing. The animals it releases also fill the roles of the other two: Pastures (Grazers: European Bison or Wild Boar; Terrestrial Pollinators: Red Deer) and Fen Wetland (Soil Rooters: Wild Boar; Wetland Engineers: Eurasian Beaver).
+_source: model analysis 2026-12-25 [role-fill lists in this file] · capture: derived · confidence: low · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Derived -- from requirements in this guide; no source states an order]`
 
 ## Gaps (not read)
 
-- The 95 species release pages not read (Established versus Flourishing and "either versus all" for their ecosystem rows; the prey-role fillers).
+- Which species fill the Medium Prey and Small Prey roles.
 - Per-reserve ecosystem availability (only the biome is sourced).
 - Starting condition of each reserve's ecosystems (the guide has no source saying whether any ecosystem comes pre-established).
 - Size (area) requirements: the game shows an area requirement ("Too Small") but no source read gave numbers.

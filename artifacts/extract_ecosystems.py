@@ -309,6 +309,67 @@ def parse_species_rows(lines):
     return out
 
 
+def parse_species_release(lines, roles):
+    """species_release.md -> {name: record} for every species with ecosystem requirements."""
+    out = {}
+    for i, ln in enumerate(lines):
+        if not ln.startswith("## Release data by species"):
+            continue
+        header, rows, j = table_after(lines, i)
+        src = parse_source(next_source(lines, j))
+        for r in rows:
+            if len(r) < 6 or r[2] in ("--", ""):
+                continue
+            eco, extra, need = [], [], []
+            for part in [p.strip() for p in r[2].split(";")]:
+                kind, _, val = part.partition(": ")
+                if kind == "Ecosystems":
+                    eco.append(val)
+                elif kind == "Nature":
+                    extra.append("also Nature Requirements: " + val)
+                elif kind == "Roles":
+                    need.append(val)
+                else:
+                    warn("species %s: requirement not understood: %r" % (r[0], part))
+            m = re.match(r"^level (\d)$", r[4])
+            unlock = "Research level %s" % m.group(1) if m else "Available without research"
+            fills = sorted(role for role, info in roles.items() if r[0] in info["fillers"])
+            out[r[0]] = species_record(r[0], "; ".join(eco + extra), ", ".join(need) or "none", unlock,
+                                       ", ".join(fills), "https://wikily.gg/planet-zoo-2/animals",
+                                       src["label_plain"], "wiki", "")
+        break
+    return out
+
+
+def check_order(res, species, ecos, roles):
+    """Every release must have all its rows met, and every Flourishing step its roles filled, by then."""
+    est, flo, out = {}, {}, set()
+    for st in res["steps"]:
+        if st["kind"] == "establish":
+            est[st["eco"]] = st["n"]
+        elif st["kind"] == "flourish":
+            if st["eco"] not in est:
+                err("%s step %d: %s is not set up yet" % (res["short"], st["n"], st["eco"]))
+            for role in ecos[st["eco"]]["roles"]:
+                if not out & set(roles.get(role, {}).get("fillers", [])):
+                    err("%s step %d: no released animal fills %s" % (res["short"], st["n"], role))
+            flo[st["eco"]] = st["n"]
+        for sp in st["releases"]:
+            rec = species.get(sp)
+            if not rec:
+                err("%s: no release requirements for %s" % (res["short"], sp))
+                continue
+            for row in rec["rows"]:
+                met = any(e in (flo if o["flourishing"] else est) for o in row["options"]
+                          for e in resolve_eco(o["eco"], sp, res["biome_ecos"], ecos))
+                if not met:
+                    err("%s step %d: %s still needs %s" % (res["short"], st["n"], sp,
+                        " or ".join(("Flourishing " if o["flourishing"] else "") + o["eco"] for o in row["options"])))
+            if "Predators" in rec["rolesRequired"] and not out & set(roles["Predators"]["fillers"]):
+                err("%s step %d: %s needs a predator released first" % (res["short"], st["n"], sp))
+        out |= set(st["releases"])
+
+
 def species_record(sp, ereq, rreq, unlock, fills, url, label, origin, date):
     rows, notes = parse_req(ereq)
     roles_req = [] if rreq.lower().startswith("none") else split_list(rreq)
@@ -468,7 +529,7 @@ def eco_names_sorted(ecos):
 
 
 def parse_steps(res, ecos, releasable):
-    """Numbered steps of a reserve -> structured steps. Variants (Sweden, Tanzania) return None."""
+    """Numbered steps of a reserve -> structured steps."""
     names = eco_names_sorted(ecos)
     steps = []
     rel = set(releasable)
@@ -491,7 +552,12 @@ def parse_steps(res, ecos, releasable):
                 err("%s step %d: unknown ecosystem %r" % (res["short"], n, eco))
             steps.append({"n": n, "kind": "flourish", "eco": eco, "releases": [], "why": "", "rules": [4]})
             continue
-        if raw.startswith("Predators last:"):
+        mg = re.match(r"^Release (.*?) \((.*)\)\.?\s*$", raw)
+        if mg:
+            steps.append({"n": n, "kind": "release", "eco": "", "releases": species_in(mg.group(1)),
+                          "why": mg.group(2), "rules": [4, 5] if "Predators" in mg.group(2) else [4]})
+            continue
+        if raw.startswith("Predators:"):
             sp = species_in(raw)
             steps.append({"n": n, "kind": "predators", "eco": "", "releases": sp, "why": "", "rules": [5, 4]})
             continue
@@ -500,7 +566,7 @@ def parse_steps(res, ecos, releasable):
             mp = re.match(r"^" + re.escape(hit) + r" \((.*?)\)\.\s*(.*)$", raw)
             paren = mp.group(1) if mp else ""
             rest = mp.group(2) if mp else raw[len(hit) + 1:]
-            mr = re.match(r"^(\d+) rows(.*)$", paren)
+            mr = re.match(r"^(\d+) rows?(.*)$", paren)
             rows_stated = int(mr.group(1)) if mr else None
             extra = mr.group(2).lstrip(",; ").strip() if mr else paren
             if re.match(r"^(elevation|water)", extra):
@@ -523,17 +589,6 @@ def parse_steps(res, ecos, releasable):
     return steps
 
 
-VARIANT_NOTES = {
-    # Neutral wording: names no other reserve, so a revealed tier never leaks another tier's name.
-    "Sweden": "This reserve has the same animals as another taiga reserve plus the Eurasian Brown Bear. "
-              "Its order is that reserve's order with two changes: the lake is made Flourishing straight "
-              "after step 1, and the Eurasian Brown Bear is released last.",
-    "Tanzania": "This order is the one for a grassland reserve with a nearly identical animal list, with two "
-                "changes: Common Ostrich and Thomson's Gazelle are released at step 1, and there is no "
-                "Meerkat on this list.",
-}
-
-
 def merge_why(msgs):
     """'Release X (fills A)' + 'Release X (fills B)' -> 'Release X (fills A and B)'."""
     out, fills = [], {}
@@ -547,36 +602,6 @@ def merge_why(msgs):
         elif m not in [o[1] for o in out]:
             out.append(("txt", m))
     return "; ".join("Release %s (fills %s)" % (o[1], " and ".join(fills[o[1]])) if o[0] == "rel" else o[1] for o in out)
-
-
-def variant_steps(res, base, ecos, releasable_full, md_text):
-    """Sweden and Tanzania are written as 'as X with these changes'. Apply the stated changes."""
-    steps = [dict(s) for s in base]
-    for s in steps:
-        s["releases"] = list(s["releases"])
-    if res["short"] == "Sweden":
-        need = ["Flourishing Lake", "Brown Bear last", "Eurasian Brown Bear last"]
-        if "Eurasian Brown Bear last" not in md_text or "make the lake Flourishing" not in md_text:
-            warn("Sweden: the variant sentence changed; re-check how its order is derived")
-        lake = next(s for s in steps if s["kind"] == "establish" and s["eco"].startswith("Lake"))
-        flo = {"n": 0, "kind": "flourish", "eco": lake["eco"], "releases": [],
-               "why": "Both of its roles can already be filled by animals released in step 1", "rules": [4]}
-        steps.insert(steps.index(lake) + 1, flo)
-        steps.append({"n": 0, "kind": "release", "eco": "", "releases": ["Eurasian Brown Bear"],
-                      "why": "Moorland plus Flourishing Lake; no prey role listed", "rules": [4, 5]})
-    elif res["short"] == "Tanzania":
-        if "Common Ostrich and Thomson's Gazelle released at step 1" not in md_text:
-            warn("Tanzania: the variant sentence changed; re-check how its order is derived")
-        first = next(s for s in steps if s["kind"] == "establish")
-        for sp in ("Common Ostrich", "Thomson's Gazelle"):
-            if sp not in first["releases"]:
-                first["releases"].append(sp)
-        for s in steps:
-            if "Meerkat" in s["releases"]:
-                s["releases"].remove("Meerkat")
-    for i, s in enumerate(steps):
-        s["n"] = i + 1
-    return steps
 
 
 # ---------------------------------------------------------------- fill template
@@ -637,7 +662,8 @@ def main():
     if len(ecos) != 32:
         warn("expected 32 ecosystems, found %d" % len(ecos))
     roles, unread = parse_roles(lines)
-    species = parse_species_rows(lines)
+    species = parse_species_release(read_lines("animals/species_release.md"), roles)
+    species.update(parse_species_rows(lines))
     rules, rules_src = parse_rules(lines)
     if len(rules) != 5:
         warn("expected 5 order rules, found %d" % len(rules))
@@ -705,7 +731,6 @@ def main():
         else:
             err("%s: no spoiler tier found" % res["full"])
     by_short = {r["short"]: r for r in res_list}
-    base_steps = {}
     reserve_out = []
     for res in res_list:
         short = res["short"]
@@ -716,12 +741,7 @@ def main():
         for sp in releasable:
             pass
         biome_ecos = [e for e in ecos if ecos[e]["biome"] == res["biome"]]
-        if res["stepsRaw"]:
-            steps = parse_steps(res, ecos, releasable)
-            base_steps[short] = steps
-        else:
-            base = base_steps.get("Scottish Highlands" if short == "Sweden" else "Great Rift Valley")
-            steps = variant_steps(res, base, ecos, releasable, res["inline"])
+        steps = parse_steps(res, ecos, releasable)
         # coverage check: every releasable species released exactly once
         released = [s for st in steps for s in st["releases"]]
         miss = [s for s in releasable if s not in released]
@@ -738,6 +758,7 @@ def main():
         res["steps"] = steps
         res["releasable"] = releasable
         res["biome_ecos"] = biome_ecos
+        check_order(res, species, ecos, roles)
 
     if ERRORS:
         print("%d error(s); data not written" % len(ERRORS))
@@ -923,7 +944,7 @@ def main():
             "orderLabel": res["src"]["label_plain"],
             "orderLabelRaw": res["src"]["label"],
             "orderConfidence": res["confidence"] or res["src"]["confidence"],
-            "variantNote": VARIANT_NOTES.get(short, ""),
+            "variantNote": "",
             "knownReq": known_cnt,
             "avail": a,
         }

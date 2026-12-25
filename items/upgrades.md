@@ -1,7 +1,7 @@
 # Planet Zoo 2 -- Upgrades (research and conservation)
 
 **status:** research-integrated
-**last_reconciled:** 2026-10-19
+**last_reconciled:** 2026-12-25
 **research_run:** P1 2026-10-19
 
 **Role split (zipper 2026-10-19, accepted as design):** this file owns the overview of the four research trees, field research and conservation projects; `research_tree.md` owns the topic-level data (level text, research gates by species). Counts here and there are the same figures on different axes.
@@ -24,7 +24,7 @@ _source: P1 result 2026-10-19 [ref 4 (wikily.gg/planet-zoo-2/research)] · captu
   _source: P1 result 2026-10-19 [ref 4 (wikily.gg/planet-zoo-2/research)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`
 - Widest-reaching diseases (species that can catch them): Salmonellosis 83, Avian Influenza 63, Campylobacteriosis 53, Botulism Toxicosis 50, Listeriosis 50, Tularemia 50.
   _source: P1 result 2026-10-19 [ref 4 (wikily.gg/planet-zoo-2/research)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Single source -- verify · class:community-wiki]`
-- **Field research exception:** 58 species open their later research levels only after an Observation Network is built in a Wildlife Reserve and the species is released there. Counts by reserve (chapter 1-3 reserves): Great Rift Valley 19 (+12), Sumatra 15 (+8), Scottish Highlands 7, Sweden 5. So "fully research a species" (achievements "Student", "Professor") can require reserve play, not just zoo research.
+- **Field research exception:** 59 species (58 at launch) open their later research levels only after an Observation Network is built in a Wildlife Reserve and the species is released there. Counts by reserve (chapter 1-3 reserves): Great Rift Valley 19 (+12), Sumatra 15 (+8), Scottish Highlands 7, Sweden 5. So "fully research a species" (achievements "Student", "Professor") can require reserve play, not just zoo research.
   _source: P1 result 2026-10-19 [ref 4 (wikily.gg/planet-zoo-2/research)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]`
 - Field research counts for the two chapter-4 reserves (late-game, puzzle-tier 2): Tanzania 10 (+3), Poland 2.
   _source: P1 result 2026-10-19 [ref 4 (wikily.gg/planet-zoo-2/research)] · capture: browser_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ `[Single source -- verify · class:community-wiki]`
@@ -46,7 +46,7 @@ _source: P1 result 2026-10-19 [ref 4 (wikily.gg/planet-zoo-2/research)] · captu
 
 > **Cross-system dependency** -- see `../dependencies.md` DEP-009: Career Bronze rewards hand out research levels.
 
-> **Cross-system dependency** -- see `../dependencies.md` DEP-012: later research levels for 58 species need an Observation Network in a reserve plus a release of the species there.
+> **Cross-system dependency** -- see `../dependencies.md` DEP-012: later research levels for 59 species need an Observation Network in a reserve plus a release of the species there.
 
 > **Cross-system dependency** -- see `../dependencies.md` DEP-013: the full-research achievements can require reserve play (see DEP-012).
 
