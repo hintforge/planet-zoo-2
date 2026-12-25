@@ -240,9 +240,8 @@ _source: P1 result 2026-10-19 [refs 3, 8] · capture: browser_fetch (refs 3, 8) 
 - **ponr-window:** n/a
 - **prereqs:** species research
 - **vector-binding:** `items/upgrades.md`
-- **status:** scaffold
-- **deferred-to:** a later doctor pass (P3 was skipped)
-- **deferred-reason:** the per-species topic set is not enumerated (members are not individual claims); the doctor research of 2026-12-08 confirmed the trigger text but found no member list per species
+- **status:** research-integrated
+- **gap:** the trigger is confirmed; which topics belong to one species is in no source read, so check the species' own education topics in the game
 _source: P1 result 2026-10-19 [refs 3, 4]; doctor result 2026-12-08 [Steam achievement text via allthings.how, SteamDB, Exophase, Epic Games Store, VGTimes, Wikily] · capture: browser_fetch (refs 3, 4) / web_fetch (2026-12-08 sources) · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ `[Confirmed: 6 sources, 1 language]` (the trigger text; the member set is not in any source)
 - Steam text: "Make every Education Topic for a species available in a zoo". Wikily counts 7 education research topics holding 37 topics and 8 stations; each species' research adds a fact sheet as an education topic. Update 1.0.10 fixed the achievement not unlocking after the requirements were met.
   _source: doctor result 2026-12-08 [Steam achievement text via the five platform pages; Wikily research page; official Update 1.0.10 notes] · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 1 · category: mainline · spoiler: progression_ `[Single source -- verify · class:community-wiki]` (the counts are Wikily's; the fix is official)
